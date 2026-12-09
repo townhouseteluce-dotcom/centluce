@@ -785,7 +785,7 @@ em { font-style: normal; color: var(--brass); }
   .hero { padding-top: 56px; }
   .hero-inner { display: grid; grid-template-columns: 1.02fr .98fr; gap: 44px; align-items: center; }
   .hero-figure { margin: 0; }
-  .hero-figure .frame { aspect-ratio: 3 / 4; }
+  .hero-figure .frame { aspect-ratio: 4 / 5; }
   .hero-figure img { object-position: 50% 55%; }
   .hero-actions .btn { flex: 0 0 auto; }
   .hero-lead { font-size: 16px; }
@@ -827,6 +827,6 @@ em { font-style: normal; color: var(--brass); }
 }
 
 @media (min-width: 1000px) {
-  .hero-title { font-size: clamp(44px, 4.6vw, 58px); }
+  .hero-title { font-size: clamp(36px, 3.7vw, 50px); }
   .hero-figure .frame { border-radius: 26px; }
 }
