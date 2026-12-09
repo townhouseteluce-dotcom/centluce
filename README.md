@@ -13,6 +13,7 @@
 | 가격 문구 | `index.html`의 `약 5억 7,400만 원선`, PRICE 섹션 |
 | 위치 문구 | `index.html`의 `둔전 일대` |
 | 도면 | PLAN 섹션의 `.ph-frame` 자리에 `<img src="assets/img/plan.jpg" alt="34평형 평면도">`로 교체 |
+| 전화번호를 바꿀 때 | `index.html`의 `010-4825-7879` 전체 검색 후 교체 (`tel:010-4825-7879`, `assets/app.js`의 `TEL`) |
 | 예시 이미지 | `assets/img/exterior-web.jpg/.webp`, `living-web`, `terrace-web` 파일을 같은 이름으로 덮어쓰기 |
 | 색·서체 | `assets/style.css` 맨 위 `:root` 변수 |
 
@@ -31,6 +32,8 @@
 ```
 git add -A && git commit -m "내용 수정" && git push
 ```
+
+> `style.css`·`app.js`를 고쳤을 때는 `index.html`의 `?v=20261209b` 부분을 임의의 새 값(예: `20261210`)으로 바꿔 주세요. 방문자 브라우저가 옛 CSS를 계속 쓰는 것을 막는 표시입니다.
 
 ## 유의
 
