@@ -314,6 +314,7 @@ em { font-style: normal; color: var(--brass); }
 .section-dark .eyebrow { color: var(--brass-soft); }
 .section-dark .section-title { color: #fff; }
 .section-dark em { color: var(--brass-soft); }
+.section-dark .section-lead { color: rgba(255, 255, 255, .82); }
 .section-dark .section-lead strong { color: #fff; }
 
 .eyebrow {
@@ -805,7 +806,7 @@ em { font-style: normal; color: var(--brass); }
   .life-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
   .gallery { grid-template-columns: 1.15fr .85fr; gap: 18px; align-items: start; }
   .shot .frame { aspect-ratio: 4 / 3.1; }
-  .shot.tall .frame { aspect-ratio: 4 / 5; }
+  .shot.tall .frame { aspect-ratio: 4 / 3.1; }
 
   .spec-list { grid-template-columns: 1fr 1fr; }
   .spec-list li { padding: 22px 20px; }
