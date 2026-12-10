@@ -776,6 +776,8 @@ em { font-style: normal; color: var(--brass); }
   font-size: 12px;
   font-weight: 700;
   color: rgba(255, 255, 255, .72);
+  text-decoration: none;
+  border-bottom: 0;
 }
 .foot-privacy summary::-webkit-details-marker { display: none; }
 .foot-privacy summary::after { content: " ＋"; color: var(--brass-soft); font-weight: 400; }
