@@ -689,6 +689,7 @@ em { font-style: normal; color: var(--brass); }
   color: var(--ink-mute);
 }
 .vf-note strong { color: var(--ink-soft); }
+.vf-consent { margin-top: 6px; font-size: 11.5px; line-height: 1.6; color: var(--ink-mute); }
 .vf-status { margin-top: 8px; font-size: 12.5px; color: var(--brass); min-height: 1em; }
 .vf-fallback {
   margin-top: 12px;
@@ -757,8 +758,31 @@ em { font-style: normal; color: var(--brass); }
   letter-spacing: .22em;
 }
 .foot-brand span { letter-spacing: .02em; font-size: 11.5px; color: var(--brass-soft); margin-left: 8px; }
-.foot-line { margin-top: 12px; color: rgba(255, 255, 255, .82); font-weight: 600; }
+.foot-contact { margin-top: 14px; }
+.foot-name { font-size: 12.5px; color: rgba(255, 255, 255, .55); }
+.foot-name strong { color: #fff; font-size: 14px; font-weight: 700; }
+.foot-line { margin-top: 6px; color: rgba(255, 255, 255, .82); font-weight: 600; }
 .foot-line a { border-bottom: 1px solid rgba(255, 255, 255, .3); }
+
+.foot-privacy {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, .12);
+  max-width: 52em;
+}
+.foot-privacy summary {
+  list-style: none;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, .72);
+}
+.foot-privacy summary::-webkit-details-marker { display: none; }
+.foot-privacy summary::after { content: " ＋"; color: var(--brass-soft); font-weight: 400; }
+.foot-privacy[open] summary::after { content: " －"; }
+.foot-privacy div { margin-top: 9px; color: rgba(255, 255, 255, .55); }
+.foot-privacy p { font-size: 11.5px; line-height: 1.8; }
+.foot-privacy strong { color: rgba(255, 255, 255, .8); font-weight: 700; }
 .foot-disc { margin-top: 14px; line-height: 1.75; max-width: 52em; }
 .foot-copy { margin-top: 18px; color: rgba(255, 255, 255, .35); font-size: 11px; }
 

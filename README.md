@@ -5,6 +5,7 @@
 - 라이브: https://townhouseteluce-dotcom.github.io/centluce/
 - 구성: `index.html` · `assets/style.css` · `assets/app.js` · `assets/img/`
 - 상담·예약 번호: **010-3371-5900** (박우경 팀장)
+- 상담 담당·개인정보 보호책임자 표기: **박우경 팀장** (푸터 `개인정보 처리 안내`, 예약 섹션 `vp-label`, 폼 안내문)
 
 ## 안내 조건 (2026-12-09~10 확정)
 
@@ -21,6 +22,7 @@
 | 바꾸고 싶은 것 | 위치 |
 | --- | --- |
 | 전화번호 | `index.html`에서 `010-3371-5900` 전체 검색 후 교체 (`tel:010-3371-5900`), 문자 수신 번호는 `assets/app.js`의 `TEL`(`01033715900`)·`TEL_TEXT` |
+| 상담 담당자 이름 | `index.html`의 `박우경` 전체 검색 (푸터 상담·개인정보 안내, 예약 카드, 폼 안내문) |
 | 가격·조건 문구 | `index.html`의 PRICE(`.price-duo`) 섹션, HERO 문구 |
 | 단지·입지 4가지 | `index.html`의 SITE(`.strength-grid`) 섹션 |
 | 위치 문구 | `index.html`의 `둔전` |
@@ -57,7 +59,7 @@
 git add -A && git commit -m "내용 수정" && git push
 ```
 
-> `style.css`·`app.js`를 고쳤을 때는 `index.html`의 `?v=20261210b` 부분을 임의의 새 값(예: `20261211`)으로 바꿔 주세요. 방문자 브라우저가 옛 CSS/JS를 계속 쓰는 것을 막는 표시입니다.
+> `style.css`·`app.js`를 고쳤을 때는 `index.html`의 `?v=20261210c` 부분을 임의의 새 값(예: `20261211`)으로 바꿔 주세요. 방문자 브라우저가 옛 CSS/JS를 계속 쓰는 것을 막는 표시입니다.
 
 ## 유의
 
