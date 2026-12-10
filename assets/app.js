@@ -1,15 +1,29 @@
-/* CENTLUCE 앞 필지 34평 — 랜딩 페이지 스크립트
-   백엔드 없이 동작합니다. 예약 문의는 문자 앱으로 내용을 넘깁니다. */
+/* CENTLUCE 용인 둔전 — 랜딩 페이지 스크립트
+   백엔드가 없습니다. 예약 문의는 방문객의 문자 앱으로 내용을 넘겨 010-3371-5900에 보내는 방식입니다.
+   서버·이메일·웹훅으로 자동 전송되는 알림은 없습니다. */
 
 (function () {
   "use strict";
 
-  var TEL = "01048257879";
+  var TEL = "01033715900";        /* 문자 수신 번호 (표시: 010-3371-5900) */
+  var TEL_TEXT = "010-3371-5900";
 
   /* ---------- 문자 예약 ---------- */
   var form = document.getElementById("smsForm");
   var status = document.getElementById("formStatus");
+  var fallback = document.getElementById("smsFallback");
+  var fallbackText = document.getElementById("smsFallbackText");
+  var retry = document.getElementById("smsRetry");
+  var copyBtn = document.getElementById("smsCopy");
   var dateInput = document.getElementById("date");
+
+  /* form.name 등은 폼 요소의 이름 접근과 겹치므로 id로 직접 잡는다. */
+  var el = {
+    name: document.getElementById("name"),
+    phone: document.getElementById("phone"),
+    date: document.getElementById("date"),
+    memo: document.getElementById("memo")
+  };
 
   if (dateInput) {
     var now = new Date();
@@ -17,44 +31,80 @@
     dateInput.min = now.getFullYear() + "-" + pad(now.getMonth() + 1) + "-" + pad(now.getDate());
   }
 
-  if (form) {
+  if (form && el.name && el.phone) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
 
-      var name = (form.name.value || "").trim();
-      var phone = (form.phone.value || "").trim();
-      var date = (form.date.value || "").trim();
-      var memo = (form.memo.value || "").trim();
+      var name = (el.name.value || "").trim();
+      var phone = (el.phone.value || "").trim();
+      var date = (el.date && el.date.value || "").trim();
+      var memo = (el.memo && el.memo.value || "").trim();
 
       if (!name) {
         status.textContent = "성함을 입력해 주세요.";
-        form.name.focus();
+        el.name.focus();
         return;
       }
-      if (!phone) {
-        status.textContent = "연락처를 입력해 주세요.";
-        form.phone.focus();
+
+      var digits = phone.replace(/[^0-9]/g, "");
+      if (digits.length < 9) {
+        status.textContent = "연락처를 다시 확인해 주세요.";
+        el.phone.focus();
         return;
       }
 
       var lines = [
-        "[센트루체 앞 필지 34평 문의]",
+        "[센트루체 방문 예약 문의]",
         "성함: " + name,
         "연락처: " + phone
       ];
       if (date) lines.push("방문 희망일: " + date);
       if (memo) lines.push("문의: " + memo);
 
-      var body = encodeURIComponent(lines.join("\n"));
+      var text = lines.join("\n");
+      var href = "sms:" + TEL + "?&body=" + encodeURIComponent(text);
+
+      if (retry) retry.setAttribute("href", href);
+      if (fallbackText) fallbackText.textContent = text;
       status.textContent = "문자 앱으로 이동합니다. 전송 버튼을 눌러 주세요.";
 
-      window.location.href = "sms:" + TEL + "?&body=" + body;
+      window.location.href = href;
+
+      /* 문자 앱이 열리지 않고 페이지가 그대로 보이면 대체 방법을 띄운다. */
+      window.setTimeout(function () {
+        if (fallback && !document.hidden) fallback.hidden = false;
+      }, 1500);
+    });
+  }
+
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function () {
+      var text = fallbackText ? fallbackText.textContent : "";
+      if (!text) return;
+
+      var done = function () { copyBtn.textContent = "복사되었습니다"; };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, manualSelect);
+      } else {
+        manualSelect();
+      }
+
+      function manualSelect() {
+        var range = document.createRange();
+        var sel = window.getSelection();
+        if (!sel || !fallbackText) return;
+        range.selectNodeContents(fallbackText);
+        sel.removeAllRanges();
+        sel.addRange(range);
+        copyBtn.textContent = "내용을 길게 눌러 복사해 주세요";
+      }
     });
   }
 
   /* ---------- 스크롤 등장 효과 ---------- */
   var targets = document.querySelectorAll(
-    ".price-card, .compare, .loc-card, .life-card, .shot, .spec-list li, .plan-main, .visit-phone, .visit-form"
+    ".price-box, .strength-card, .loc-card, .life-card, .shot, .spec-list li, .plan-main, .visit-phone, .visit-form"
   );
 
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
