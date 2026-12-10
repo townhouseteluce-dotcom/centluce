@@ -841,7 +841,7 @@ em { font-style: normal; color: var(--brass); }
   .ph-frame { margin: 18px; }
   .ph-text { padding: 0 26px 0 0; }
 
-  .visit-grid { grid-template-columns: .85fr 1.15fr; gap: 18px; }
+  .visit-grid { grid-template-columns: .85fr 1.15fr; gap: 18px; align-items: start; }
   .visit-phone { padding: 30px 26px; }
   .visit-form { padding: 26px 26px 24px; }
 
