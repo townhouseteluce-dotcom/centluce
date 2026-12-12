@@ -127,3 +127,79 @@
     targets.forEach(function (el) { io.observe(el); });
   }
 })();
+
+/* ---------- 혜택 팝업 (선착순 한정 3세대 · 사전 상담 예약 고객 한정) ---------- */
+(function () {
+  "use strict";
+
+  var dlg = document.getElementById("benefitDialog");
+  if (!dlg || typeof dlg.showModal !== "function") return;
+
+  var KEY = "centluce.benefit.hiddenOn";
+
+  function todayKey() {
+    var d = new Date();
+    var p = function (n) { return String(n).padStart(2, "0"); };
+    return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
+  }
+
+  function setHidden() {
+    try { window.localStorage.setItem(KEY, todayKey()); } catch (e) { /* 저장이 막힌 브라우저는 무시 */ }
+  }
+  function isHiddenToday() {
+    try { return window.localStorage.getItem(KEY) === todayKey(); } catch (e) { return false; }
+  }
+
+  function openDialog() {
+    if (dlg.open) return;
+    dlg.showModal();
+    document.documentElement.classList.add("bn-lock");
+    var first = dlg.querySelector("[data-bn-close]");
+    if (first) first.focus();
+  }
+
+  function closeDialog() {
+    if (dlg.open) dlg.close();
+    document.documentElement.classList.remove("bn-lock");
+  }
+
+  dlg.addEventListener("close", function () {
+    document.documentElement.classList.remove("bn-lock");
+  });
+
+  /* 바깥(백드롭) 클릭으로 닫기 */
+  dlg.addEventListener("click", function (e) {
+    if (e.target === dlg) closeDialog();
+  });
+
+  dlg.querySelectorAll("[data-bn-close]").forEach(function (btn) {
+    btn.addEventListener("click", closeDialog);
+  });
+
+  var todayBtn = dlg.querySelector("[data-bn-today]");
+  if (todayBtn) {
+    todayBtn.addEventListener("click", function () {
+      setHidden();
+      closeDialog();
+    });
+  }
+
+  /* 방문 예약 문의 — 팝업을 닫고 예약 섹션으로 이동 */
+  var smsLink = dlg.querySelector("[data-bn-sms]");
+  if (smsLink) {
+    smsLink.addEventListener("click", function (e) {
+      e.preventDefault();
+      closeDialog();
+      var target = document.getElementById("visit");
+      if (target && target.scrollIntoView) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
+
+  /* 푸터의 '혜택 다시 보기' */
+  var reopen = document.getElementById("benefitOpen");
+  if (reopen) reopen.addEventListener("click", openDialog);
+
+  if (!isHiddenToday()) {
+    window.setTimeout(openDialog, 700);
+  }
+})();
