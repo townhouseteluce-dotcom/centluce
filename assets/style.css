@@ -531,15 +531,15 @@ em { font-style: normal; color: var(--brass); }
   margin-top: 26px;
   padding: 22px 20px;
   border-radius: 18px;
-  border: 1px solid rgba(200, 168, 120, .38);
+  border: 1.5px solid rgba(166, 124, 55, .40);
   background:
-    radial-gradient(120% 140% at 100% 0%, rgba(200, 168, 120, .16) 0%, rgba(200, 168, 120, 0) 62%),
-    rgba(255, 255, 255, .04);
+    radial-gradient(120% 140% at 100% 0%, rgba(200, 168, 120, .20) 0%, rgba(200, 168, 120, 0) 62%),
+    #fffdf8;
 }
 .lp-label {
   font-size: 11.5px;
   letter-spacing: .18em;
-  color: var(--brass-soft);
+  color: var(--brass);
   font-weight: 700;
 }
 .lp-value {
@@ -547,16 +547,17 @@ em { font-style: normal; color: var(--brass); }
   font-family: "Noto Serif KR", serif;
   font-size: clamp(34px, 10vw, 46px);
   font-weight: 700;
-  color: #f7efe1;
+  color: var(--ink);
   line-height: 1.12;
 }
-.lp-value em { color: var(--brass-soft); }
+.lp-value em { color: var(--brass); }
 .lp-desc {
   margin-top: 10px;
   font-size: 13.5px;
   line-height: 1.72;
-  color: rgba(255, 255, 255, .84);
+  color: var(--ink-soft);
 }
+.lp-desc strong { color: var(--ink); }
 
 /* ---------- photo gallery ---------- */
 .shots { margin-top: 22px; display: grid; gap: 16px; }
