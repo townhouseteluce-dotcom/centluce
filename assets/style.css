@@ -602,7 +602,46 @@ em { font-style: normal; color: var(--brass); }
   border-radius: 7px;
 }
 
-/* ---------- video link card ---------- */
+/* ---------- video link card & grid ---------- */
+.video-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 24px;
+}
+@media (min-width: 680px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.video-player-box {
+  background: #ffffff;
+  border: 1px solid rgba(166, 124, 55, .32);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 16px 36px -24px rgba(84, 66, 42, .18);
+}
+.video-player-box video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #111;
+  display: block;
+}
+.video-player-meta {
+  padding: 14px 16px;
+}
+.video-player-title {
+  font-family: "Noto Serif KR", serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.video-player-desc {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
 .video-card {
   display: block;
   margin-top: 24px;
@@ -695,6 +734,89 @@ em { font-style: normal; color: var(--brass); }
 .spec-ico svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .spec-t { font-weight: 700; font-size: 14.5px; color: var(--deep); }
 .spec-d { font-size: 12.5px; color: var(--ink-soft); margin-top: 3px; line-height: 1.65; }
+
+/* ---------- site plan frame ---------- */
+.site-plan-frame {
+  margin-top: 24px;
+  background: #ffffff;
+  border: 1px solid rgba(166, 124, 55, .35);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 48px -28px rgba(84, 66, 42, .2);
+  padding: 16px;
+}
+.site-plan-img {
+  width: 100%;
+  max-width: 800px;
+  margin-inline: auto;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+  border: 1px solid var(--line-soft);
+}
+.site-plan-legend {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  padding: 16px;
+  background: var(--paper-2);
+  border-radius: 14px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+.site-plan-legend p { margin: 0; }
+.site-plan-legend strong {
+  color: var(--brass);
+  font-weight: 700;
+  display: block;
+  margin-bottom: 2px;
+}
+
+/* ---------- location map card ---------- */
+.loc-pin-banner {
+  margin-top: 20px;
+  padding: 18px 20px;
+  background: linear-gradient(135deg, #fffdf8, #f7efe0);
+  border: 1.5px solid rgba(166, 124, 55, .45);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+}
+.loc-pin-badge {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: .02em;
+  color: #fff;
+  background: linear-gradient(135deg, #9f7531, #b88c43);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.loc-pin-addr {
+  margin-top: 8px;
+  font-family: "Noto Serif KR", serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.loc-pin-sub {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+.loc-map-embed {
+  margin-top: 14px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(166, 124, 55, .32);
+  background: #f5efe3;
+}
+.loc-map-embed iframe {
+  width: 100%;
+  height: 280px;
+  border: 0;
+  display: block;
+}
 
 /* ---------- plan placeholder ---------- */
 .plan-main {
