@@ -389,6 +389,11 @@ em { font-style: normal; color: var(--brass); }
   color: var(--ink);
 }
 .pb-value em { color: #9c7129; font-weight: 700; }
+.pb-value.pb-value-consult {
+  font-size: clamp(21px, 5.8vw, 28px);
+  letter-spacing: -.01em;
+  color: var(--ink-soft);
+}
 .pb-sub {
   margin-top: 8px;
   font-size: 12.5px;
