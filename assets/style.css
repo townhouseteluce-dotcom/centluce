@@ -1052,7 +1052,9 @@ html.bn-lock, body.bn-lock { overflow: hidden; }
   border: 1px solid var(--line);
   border-radius: 22px;
   box-shadow: 0 30px 70px -28px rgba(10, 18, 14, .6);
-  overflow: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
 }
 
 .bn-x {
@@ -1075,6 +1077,7 @@ html.bn-lock, body.bn-lock { overflow: hidden; }
 .bn-x:hover { background: rgba(255, 255, 255, .24); }
 
 .bn-head {
+  flex: 0 0 auto;
   padding: 22px 20px 18px;
   background: linear-gradient(158deg, var(--deep) 0%, var(--deep-2) 72%, #24382f 100%);
   color: var(--white);
@@ -1126,10 +1129,7 @@ html.bn-lock, body.bn-lock { overflow: hidden; }
 .bn-cond strong { color: #fff; font-weight: 700; }
 
 .bn-body {
-  flex: 1 1 auto;
-  min-height: 0;
-  overflow-y: auto;
-  -webkit-overflow-scrolling: touch;
+  flex: 0 0 auto;
   padding: 4px 18px 6px;
   background: var(--white);
 }
@@ -1177,10 +1177,14 @@ html.bn-lock, body.bn-lock { overflow: hidden; }
 }
 
 .bn-foot {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
   flex: 0 0 auto;
   padding: 12px 18px calc(14px + env(safe-area-inset-bottom));
   border-top: 1px solid var(--line-soft);
   background: var(--paper);
+  box-shadow: 0 -10px 18px -14px rgba(22, 35, 30, .35);
 }
 .bn-foot-cond {
   margin: 0 0 9px;
