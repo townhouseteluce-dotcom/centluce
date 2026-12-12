@@ -156,6 +156,36 @@ em { font-style: normal; color: var(--brass); }
   to { transform: translateX(-50%); }
 }
 
+/* ---------- 상단 메뉴 바 (현장 안내 · 입지 · 방문 예약 · 용인 칼럼) ---------- */
+.subnav {
+  background: #fff;
+  border-bottom: 1px solid var(--line-soft);
+}
+.subnav-inner {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  height: 46px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.subnav-inner::-webkit-scrollbar { display: none; }
+.subnav-link {
+  flex: 0 0 auto;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .01em;
+  color: var(--ink-soft);
+  padding: 4px 0 3px;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+.subnav-link:hover { color: var(--deep); }
+.subnav-link.is-current {
+  color: #8c6220;
+  border-bottom-color: var(--brass);
+}
+
 /* ---------- hero ---------- */
 .hero {
   padding: 38px 0 0;
