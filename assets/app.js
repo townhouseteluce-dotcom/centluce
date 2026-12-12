@@ -1,12 +1,12 @@
-/* CENTLUCE 용인 둔전 — 랜딩 페이지 스크립트
-   백엔드가 없습니다. 예약 문의는 방문객의 문자 앱으로 내용을 넘겨 010-3371-5900에 보내는 방식입니다.
+/* CENTLUCE 용인 포곡 — 랜딩 페이지 스크립트
+   백엔드가 없습니다. 예약 문의는 방문객의 문자 앱으로 내용을 넘겨 010-4825-7879에 보내는 방식입니다.
    서버·이메일·웹훅으로 자동 전송되는 알림은 없습니다. */
 
 (function () {
   "use strict";
 
-  var TEL = "01033715900";        /* 문자 수신 번호 (표시: 010-3371-5900) */
-  var TEL_TEXT = "010-3371-5900";
+  var TEL = "01048257879";        /* 문자 수신 번호 (표시: 010-4825-7879) */
+  var TEL_TEXT = "010-4825-7879";
 
   /* ---------- 문자 예약 ---------- */
   var form = document.getElementById("smsForm");
@@ -104,7 +104,7 @@
 
   /* ---------- 스크롤 등장 효과 ---------- */
   var targets = document.querySelectorAll(
-    ".price-box, .strength-card, .loc-card, .life-card, .shot, .spec-list li, .plan-main, .visit-phone, .visit-form"
+    ".lead-price, .price-box, .strength-card, .loc-card, .life-card, .shot, .spec-list li, .plan-main, .video-card, .visit-phone, .visit-form"
   );
 
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
