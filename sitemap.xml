@@ -1,27 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://wkhousing.com/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://wkhousing.com/assets/img/og-home.jpg</image:loc>
+      <image:title>용인 센트루체 — 처인구 포곡읍 영문리 34평 단독주택 낮 외관</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://wkhousing.com/assets/img/hero-exterior.jpg</image:loc>
+      <image:title>센트루체 단독주택 외관 — 마당과 테라스</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://wkhousing.com/magazine/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://wkhousing.com/assets/img/og-magazine.jpg</image:loc>
+      <image:title>용인 칼럼 — 용인특례시 처인구 교통·산업·주거 변화</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://wkhousing.com/magazine/yongin-residence-tax-2027/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://wkhousing.com/assets/img/og-unit.jpg</image:loc>
+      <image:title>보유가 아니라 거주 — 2027년부터 달라지는 1주택 세제</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://wkhousing.com/magazine/yongin-cheoin-three-axes/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://wkhousing.com/assets/img/og-magazine.jpg</image:loc>
+      <image:title>반도체·고속도로·철도 — 2026년 겨울 용인 처인구에서 움직인 세 가지</image:title>
+    </image:image>
   </url>
 </urlset>

@@ -64,6 +64,22 @@ git add -A && git commit -m "내용 수정" && git push
 
 > `style.css`·`app.js`를 고쳤을 때는 `index.html`의 `?v=20261210d` 부분을 임의의 새 값(예: `20261211`)으로 바꿔 주세요. 방문자 브라우저가 옛 CSS/JS를 계속 쓰는 것을 막는 표시입니다.
 
+## 검색 노출(SEO) 관리 — 2026-12-13 보강
+
+| 항목 | 내용 |
+| --- | --- |
+| canonical | 모든 공개 페이지 head에 자기 주소로 1개만 |
+| og / twitter | `og:url`·`og:image`(1200×630 JPEG)·`og:image:alt`·`twitter:card=summary_large_image` |
+| OG 대표 이미지 | `assets/img/og-home.jpg`(홈) · `og-magazine.jpg`(칼럼 목록·칼럼 01) · `og-unit.jpg`(칼럼 02) — 낮 외관 실사 크롭 |
+| 파비콘 | `favicon.svg`·`favicon.ico`·`favicon-32.png`·`favicon-192.png`·`favicon-512.png`·`apple-touch-icon.png` (2026-12-13 생성) |
+| JSON-LD | 홈: WebSite·RealEstateAgent·RealEstateListing(34평 572,000,000원)·BreadcrumbList / 칼럼 목록: CollectionPage / 칼럼: Article·BreadcrumbList |
+| 인증 | `naver-site-verification` 메타(홈), `google79b441060ba70d7b.html`(구글) |
+| robots.txt | `Allow: /` + `Disallow: /report/` + `Sitemap: https://wkhousing.com/sitemap.xml` |
+| sitemap.xml | 공개 4페이지 + 이미지 사이트맵 확장. **`/report/`는 넣지 않습니다.** |
+| 내부 보고서 | `/report/`는 `noindex, nofollow` 유지 + robots.txt 제외 |
+
+> 새 칼럼을 발행하면 ① `sitemap.xml`에 URL·`lastmod`·대표 이미지 추가 ② `magazine/index.html` 목록 카드 추가 ③ 필요하면 `magazine/`의 CollectionPage JSON-LD `hasPart`에도 추가.
+
 ## 유의
 
 - 금액·사양은 기준값이며, 세대 위치·평수·잔금 조건에 따라 달라집니다. 즉시입주 여부는 세대별로 확인이 필요합니다.
