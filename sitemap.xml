@@ -17,12 +17,22 @@
   </url>
   <url>
     <loc>https://wkhousing.com/magazine/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://wkhousing.com/assets/img/og-magazine.jpg</image:loc>
       <image:title>용인 칼럼 — 용인특례시 처인구 교통·산업·주거 변화</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://wkhousing.com/magazine/yongin-mortgage-threshold-2027/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://wkhousing.com/assets/img/og-magazine.jpg</image:loc>
+      <image:title>수도권이라는 조건 — 2027년 주택담보대출, 용인에서 갈리는 두 개의 선</image:title>
     </image:image>
   </url>
   <url>
