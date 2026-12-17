@@ -46,6 +46,11 @@
 <link rel="preload" as="image" href="assets/img/hero-exterior.webp" type="image/webp">
 <link rel="sitemap" type="application/xml" title="사이트맵" href="/sitemap.xml">
 <link rel="stylesheet" href="assets/style.css?v=20261212g">
+<style>
+.check-more { display:grid; gap:10px; margin-top:14px; }
+.check-more a { display:flex; gap:10px; align-items:baseline; padding:12px 14px; background:var(--white); border:1px solid var(--line-soft); border-radius:12px; font-size:13px; font-weight:600; color:var(--deep); }
+.check-more a span { flex:0 0 auto; font-family:"Noto Serif KR", serif; font-size:11px; color:var(--brass); }
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -96,8 +101,67 @@
       "@type": "BreadcrumbList",
       "@id": "https://wkhousing.com/#breadcrumb",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "용인 센트루체", "item": "https://wkhousing.com/" }
+        { "@type": "ListItem", "position": 1, "name": "용인 센트루체", "item": "https://wkhousing.com/" },
+        { "@type": "ListItem", "position": 2, "name": "자주 묻는 것들", "item": "https://wkhousing.com/#faq" }
       ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://wkhousing.com/#faq",
+  "url": "https://wkhousing.com/",
+  "name": "용인 센트루체 자주 묻는 것들",
+  "inLanguage": "ko",
+  "isPartOf": { "@id": "https://wkhousing.com/#website" },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "가격은 얼마인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "34평 빈 필지 맞춤설계는 5억 7,200만 원입니다. 이미 지어져 바로 입주하는 즉시입주 3세대는 세대별 조건이 달라 가격은 방문 상담 시 안내드립니다. 실입주금은 2억대부터 상담 가능하며, 세대 위치와 사양·잔금 조건에 따라 달라지므로 확정 금액은 상담에서 정리해 드립니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "실입주금 2억대는 어떤 뜻인가요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "입주까지 실제로 준비하시는 금액을 말합니다. 세대와 평수, 잔금 조건에 따라 달라지므로 정확한 금액과 납부 일정은 상담에서 세대별로 정리해 드립니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "대출은 어디까지 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "세대 조건에 따라 대출 최대 80%까지 가능한 조건으로 안내하고 있습니다. 실제 한도와 금리·기간은 금융기관 심사와 개인 신용·소득 조건에 따라 달라지므로, 상담에서 세대별로 확인해 드립니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "지금 바로 입주할 수 있는 세대가 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "3세대가 지어져 있어 바로 입주가 가능합니다. 벙커 주차장에서 비를 맞지 않고 실내로 연결되고, 차 2대 이상을 세울 수 있습니다. 잔여 세대 상황은 달라질 수 있으니 원하시는 평수를 말씀해 주시면 남은 세대와 조건을 확인해 드립니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "2세대 분리 세대도 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "맞춤설계에서 2세대가 따로 지낼 수 있는 구조를 선택할 수 있습니다. 구조와 면적, 금액은 세대별로 다르므로 상담 시 함께 정리해 드립니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "도면과 평면도는 언제 볼 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "34평 확정 도면은 준비 중이며, 나오는 대로 이 페이지에 업데이트합니다. 즉시입주 3세대의 평면과 면적은 상담 시 세대별로 안내드립니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "예약 없이 방문해도 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "현장은 100% 사전예약제로 운영됩니다. 방문 시간을 미리 남겨 주시면 안내와 함께 준비해 두겠습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "주차는 어떻게 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "벙커 주차장에 차 2대 이상을 세울 수 있고, 주차장에서 바로 실내로 연결됩니다. 방문 시 주차 위치는 예약 확인 후 안내드립니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "상세 위치와 지번을 알려 주실 수 있나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "경기도 용인특례시 처인구 포곡읍 영문리 일원입니다. 상세 지번과 현장 위치는 예약 후 안내드립니다." }
     }
   ]
 }
@@ -135,6 +199,8 @@
   <div class="wrap subnav-inner">
     <a class="subnav-link is-current" href="#top" aria-current="page">현장 안내</a>
     <a class="subnav-link" href="#location">입지</a>
+    <a class="subnav-link" href="#checklist">확인사항</a>
+    <a class="subnav-link" href="#faq">FAQ</a>
     <a class="subnav-link" href="#visit">방문 예약</a>
     <a class="subnav-link" href="/magazine/">용인 칼럼</a>
   </div>
@@ -693,6 +759,88 @@
     </div>
   </section>
 
+  <!-- CHECKLIST -->
+  <section class="section section-tint" id="checklist">
+    <div class="wrap">
+      <p class="eyebrow">CHECKLIST</p>
+      <h2 class="section-title">계약 전에 확인할 것,<br><em>여덟 가지</em></h2>
+      <p class="section-lead">
+        단독주택은 아파트처럼 정해진 모집공고가 없습니다. 그래서 같은 조건으로 비교하려면 계약 전에 무엇을 확인해야 하는지가 먼저입니다.
+        아래는 방문 상담에서 함께 짚는 항목입니다. 확인한 서류는 사본으로 받아 두시는 편이 좋습니다.
+      </p>
+
+      <div class="strength-grid">
+        <div class="strength-card">
+          <span class="strength-n" aria-hidden="true">01</span>
+          <div>
+            <p class="strength-t">대지 지분과 등기부등본</p>
+            <p class="strength-d">세대별 대지 지분 면적과 등기부등본의 소유자·근저당·가압류 여부를 계약 전에 확인합니다. 배치도와 지번이 같은지도 함께 봅니다.</p>
+          </div>
+        </div>
+        <div class="strength-card">
+          <span class="strength-n" aria-hidden="true">02</span>
+          <div>
+            <p class="strength-t">건축 허가와 사용승인</p>
+            <p class="strength-d">맞춤설계는 착공 전 건축허가 내용을, 즉시입주 세대는 사용승인과 건축물대장(면적·구조)을 확인합니다.</p>
+          </div>
+        </div>
+        <div class="strength-card">
+          <span class="strength-n" aria-hidden="true">03</span>
+          <div>
+            <p class="strength-t">실입주금 구성</p>
+            <p class="strength-d">계약금·중도금·잔금 일정과 취득세·등기비 같은 부대비용을 합쳐, 실제로 나가는 돈을 항목별로 계산해 둡니다.</p>
+          </div>
+        </div>
+        <div class="strength-card">
+          <span class="strength-n" aria-hidden="true">04</span>
+          <div>
+            <p class="strength-t">대출 조건은 서면으로</p>
+            <p class="strength-d">대출 최대 80%는 금융기관 심사와 세대·개인 조건에 따라 달라집니다. 한도·금리·기간·중도상환 조건을 서면으로 받아 두세요.</p>
+          </div>
+        </div>
+        <div class="strength-card">
+          <span class="strength-n" aria-hidden="true">05</span>
+          <div>
+            <p class="strength-t">소유권 이전 시점</p>
+            <p class="strength-d">계약금 납부 후 토지 소유권이 먼저 이전되는 구조라면, 이전 시점과 그때 설정되는 담보·근저당 내용을 계약서에서 확인합니다.</p>
+          </div>
+        </div>
+        <div class="strength-card">
+          <span class="strength-n" aria-hidden="true">06</span>
+          <div>
+            <p class="strength-t">단지 도로와 인도 관리</p>
+            <p class="strength-d">양쪽 인도를 갖춘 8m 단지 도로의 지목과 관리 주체(사유지·시유지), 배수·제설 비용 부담을 확인합니다.</p>
+          </div>
+        </div>
+        <div class="strength-card">
+          <span class="strength-n" aria-hidden="true">07</span>
+          <div>
+            <p class="strength-t">주차 진입 조건</p>
+            <p class="strength-d">벙커 주차장 진입 높이와 폭, 차 2대 주차 가능 여부, 전기차 충전 설비 계획을 방문 때 직접 확인합니다.</p>
+          </div>
+        </div>
+        <div class="strength-card">
+          <span class="strength-n" aria-hidden="true">08</span>
+          <div>
+            <p class="strength-t">계약서 특약</p>
+            <p class="strength-d">금액·사양·잔금일과 지연될 때의 처리(해제·위약금)를 말로 끝내지 않고 특약 조항으로 남깁니다.</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="fine">
+        ※ 표시된 금액·조건은 기준값이며 계약 조건은 상담 및 계약서 기준입니다. 대출·세금은 금융기관과 과세관청의 심사·기준에 따릅니다.
+      </p>
+
+      <div class="check-more">
+        <a href="/magazine/yongin-pogok-road-jtx-2026/"><span>칼럼</span>포곡읍 둔전리 380m 도로 개통과 JTX·경강선 — 처인구 생활도로·철도 현안</a>
+        <a href="/magazine/yongin-mortgage-threshold-2027/"><span>칼럼</span>2027년 주택담보대출, 용인에서 갈리는 두 개의 선</a>
+        <a href="/magazine/yongin-residence-tax-2027/"><span>칼럼</span>2027년부터 달라지는 1주택 세제 — 확정된 것과 남은 것</a>
+        <a href="/magazine/"><span>전체</span>용인 칼럼 전체 보기</a>
+      </div>
+    </div>
+  </section>
+
   <!-- FAQ -->
   <section class="section" id="faq">
     <div class="wrap">
@@ -707,6 +855,10 @@
         <details>
           <summary>실입주금 2억대는 어떤 뜻인가요?</summary>
           <p>입주까지 실제로 준비하시는 금액을 말합니다. 세대와 평수, 잔금 조건에 따라 달라지므로 정확한 금액과 납부 일정은 상담에서 세대별로 정리해 드립니다.</p>
+        </details>
+        <details>
+          <summary>대출은 어디까지 되나요?</summary>
+          <p>세대 조건에 따라 <strong>대출 최대 80%</strong>까지 가능한 조건으로 안내하고 있습니다. 실제 한도와 금리·기간은 금융기관 심사와 개인 신용·소득 조건에 따라 달라지므로, 상담에서 세대별로 확인해 드립니다.</p>
         </details>
         <details>
           <summary>지금 바로 입주할 수 있는 세대가 있나요?</summary>
