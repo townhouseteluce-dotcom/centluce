@@ -17,12 +17,22 @@
   </url>
   <url>
     <loc>https://wkhousing.com/magazine/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://wkhousing.com/assets/img/og-magazine.jpg</image:loc>
       <image:title>용인 칼럼 — 용인특례시 처인구 교통·산업·주거 변화</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://wkhousing.com/magazine/yongin-cheoin-office-relocation-2032/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://wkhousing.com/assets/img/og-magazine.jpg</image:loc>
+      <image:title>2032년 처인구청이 마평동으로 — 김량장동 원도심의 빈자리와 12월 2주 처인구 +0.01%</image:title>
     </image:image>
   </url>
   <url>
