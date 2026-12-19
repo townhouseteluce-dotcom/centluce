@@ -17,12 +17,22 @@
   </url>
   <url>
     <loc>https://wkhousing.com/magazine/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://wkhousing.com/assets/img/og-magazine.jpg</image:loc>
       <image:title>용인 칼럼 — 용인특례시 처인구 교통·산업·주거 변화</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://wkhousing.com/magazine/yongin-railway-fund-2026/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://wkhousing.com/assets/img/og-magazine.jpg</image:loc>
+      <image:title>2030년까지 최대 1조 원 철도기금 — 경강선 연장·JTX·신봉동백선, 12월 용인 철도망 정리</image:title>
     </image:image>
   </url>
   <url>
