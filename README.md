@@ -2,10 +2,10 @@
 
 용인특례시 처인구 포곡읍 영문리 **센트루체** 안내용 단독 랜딩 페이지입니다.
 
-- 라이브: https://townhouseteluce-dotcom.github.io/centluce/
-- 구성: `index.html` · `assets/style.css` · `assets/app.js` · `assets/img/`
-- 상담·예약 번호: **010-4825-7879** (담당 팀장)
-- 상담 담당·개인정보 보호책임자 표기: **담당 팀장** (푸터 `개인정보 처리 안내`, 예약 섹션 `vp-label`, 폼 안내문)
+- 라이브: https://wkhousing.com/
+- 구성: `index.html` · `assets/style.css` · `assets/app.js` · `assets/img/` · `assets/video/`
+- 상담·예약 번호: **010-4825-7879** · **010-3371-5900** (우경컨설팅)
+- **2026-12-22 전면 개편**: 실제 현장 촬영 영상 5종(`assets/video/hero-tour.mp4`, `tour-interior.mp4`, `tour-entry.mp4`, `tour-room.mp4`, `tour-terrace.mp4` — 2026-12-12 현장 방문 촬영 무편집 실사)과 실사 사진(외관 6컷·실내 5컷·노을 2컷, 가상 연출 없음) 중심으로 재구성했습니다. 기존 AI·슬라이드 홍보영상(`exterior.mp4`·`interior.mp4`)과 가상 연출 실내 사진, 유튜브 쇼츠 임베드는 모두 제거했습니다.
 
 ## 안내 조건 (2026-12-12 가격 정정)
 

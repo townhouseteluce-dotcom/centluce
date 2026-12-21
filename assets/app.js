@@ -1,4 +1,4 @@
-/* CENTLUCE 용인 포곡 — 랜딩 페이지 스크립트
+/* CENTLUCE 용인 센트루체 — 랜딩 페이지 스크립트 (2026.12.22 개편)
    백엔드가 없습니다. 예약 문의는 방문객의 문자 앱으로 내용을 넘겨 010-4825-7879에 보내는 방식입니다.
    서버·이메일·웹훅으로 자동 전송되는 알림은 없습니다. */
 
@@ -104,7 +104,7 @@
 
   /* ---------- 스크롤 등장 효과 ---------- */
   var targets = document.querySelectorAll(
-    ".lead-price, .price-box, .strength-card, .loc-card, .life-card, .shot, .spec-list li, .plan-main, .video-card, .visit-phone, .visit-form"
+    ".price-card, .strength-card, .loc-card, .life-card, .ph, .spec-list li, .site-plan-frame, .reel-card, .film-info, .visit-phone, .visit-form, .benefit-list li"
   );
 
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -128,7 +128,122 @@
   }
 })();
 
-/* ---------- 혜택 팝업 (선착순 한정 3세대 · 사전 상담 예약 고객 한정) ---------- */
+/* ---------- 현장 영상: 히어로 일시정지 · 릴 자동재생/탭 재생 · 사진 확대 ---------- */
+(function () {
+  "use strict";
+
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* 히어로 배경 영상 일시정지/재생 */
+  var hero = document.getElementById("heroVideo");
+  var heroBtn = document.getElementById("heroToggle");
+  if (hero) {
+    hero.muted = true;
+    if (reduce) {
+      try { hero.pause(); } catch (e) {}
+    }
+    if (heroBtn) {
+      heroBtn.addEventListener("click", function () {
+        if (hero.paused) {
+          var p = hero.play();
+          if (p && p.catch) p.catch(function () {});
+          heroBtn.textContent = "Ⅱ";
+          heroBtn.setAttribute("aria-pressed", "false");
+          heroBtn.setAttribute("aria-label", "현장 영상 일시정지");
+        } else {
+          hero.pause();
+          heroBtn.textContent = "▶";
+          heroBtn.setAttribute("aria-pressed", "true");
+          heroBtn.setAttribute("aria-label", "현장 영상 재생");
+        }
+      });
+    }
+  }
+
+  /* 현장 영상 릴(세로 카드) — 화면에 들어오면 자동 재생, 벗어나면 정지 */
+  var reels = Array.prototype.slice.call(document.querySelectorAll(".reel-video"));
+
+  reels.forEach(function (v) {
+    v.muted = true;
+    v.setAttribute("muted", "");
+    var frame = v.closest(".reel-frame");
+    var btn = frame ? frame.querySelector(".reel-btn") : null;
+
+    function sync() {
+      if (btn) {
+        var paused = v.paused;
+        btn.textContent = paused ? "▶" : "Ⅱ";
+        btn.setAttribute("aria-pressed", paused ? "true" : "false");
+        btn.setAttribute("aria-label", paused ? "영상 재생" : "영상 일시정지");
+      }
+    }
+
+    v.addEventListener("play", sync);
+    v.addEventListener("pause", sync);
+    sync();
+
+    if (btn) {
+      btn.addEventListener("click", function () {
+        if (v.paused) {
+          var p = v.play();
+          if (p && p.catch) p.catch(function () {});
+        } else {
+          v.pause();
+        }
+      });
+    }
+
+    if (reduce || !("IntersectionObserver" in window)) return;
+
+    var seen = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          var p = v.play();
+          if (p && p.catch) p.catch(function () {});
+        } else {
+          v.pause();
+        }
+      });
+    }, { threshold: 0.35 });
+
+    seen.observe(v);
+  });
+
+  /* ---------- 사진 확대 보기(라이트박스) ---------- */
+  var lb = document.getElementById("lightbox");
+  var lbImg = document.getElementById("lbImg");
+  var lbCap = document.getElementById("lbCap");
+  if (lb && lbImg && typeof lb.showModal === "function") {
+    document.querySelectorAll(".ph[data-lightbox]").forEach(function (fig) {
+      fig.setAttribute("role", "button");
+      fig.setAttribute("tabindex", "0");
+      fig.addEventListener("click", function () { openLb(fig); });
+      fig.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLb(fig); }
+      });
+    });
+
+    function openLb(fig) {
+      var img = fig.querySelector("img");
+      var src = fig.getAttribute("data-src") || (img ? img.currentSrc || img.src : "");
+      var cap = fig.getAttribute("data-cap") || (fig.querySelector("figcaption") ? fig.querySelector("figcaption").textContent : "");
+      lbImg.src = src;
+      lbImg.alt = img ? img.alt : cap;
+      if (lbCap) lbCap.textContent = cap;
+      lb.showModal();
+      document.documentElement.classList.add("bn-lock");
+    }
+    function closeLb() {
+      if (lb.open) lb.close();
+      document.documentElement.classList.remove("bn-lock");
+    }
+    lb.addEventListener("close", function () { document.documentElement.classList.remove("bn-lock"); });
+    lb.addEventListener("click", function (e) { if (e.target === lb) closeLb(); });
+    lb.querySelectorAll("[data-lb-close]").forEach(function (b) { b.addEventListener("click", closeLb); });
+  }
+})();
+
+/* ---------- 혜택 팝업 (선착순 3세대 풀옵션+태양광 3kW · 사전 상담 예약 고객 한정) ---------- */
 (function () {
   "use strict";
 
