@@ -25,12 +25,22 @@
   </url>
   <url>
     <loc>https://wkhousing.com/magazine/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://wkhousing.com/assets/img/og-magazine.jpg</image:loc>
       <image:title>용인 칼럼 — 용인특례시 처인구 교통·산업·주거 변화</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://wkhousing.com/magazine/yongin-sewerage-masterplan-2040/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://wkhousing.com/assets/img/og-magazine.jpg</image:loc>
+      <image:title>2040년 용인 하수처리 용량 29% 확대 — 역삼·동림 신설, 송전 13배 증설, 132개 개발계획이 만든 인프라 숫자</image:title>
     </image:image>
   </url>
   <url>
