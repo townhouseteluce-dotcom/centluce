@@ -339,7 +339,7 @@ section[id], main[id] { scroll-margin-top: calc(var(--head-h) + var(--ticker-h) 
   display: grid;
   grid-template-columns: 1fr;
   gap: 22px;
-  padding: 18px 0 40px;
+  padding: 18px 20px 40px;
 }
 .hero-stage { order: -1; }
 
@@ -1239,15 +1239,26 @@ section[id], main[id] { scroll-margin-top: calc(var(--head-h) + var(--ticker-h) 
   align-items: center;
   justify-content: center;
   gap: 8px;
-  height: 58px;
-  font-size: 15px;
+  min-height: 60px;
+  padding: 7px 10px;
+  font-size: 14px;
   font-weight: 700;
   color: var(--ink);
   background: var(--paper);
 }
-.cta-bar svg { width: 17px; height: 17px; }
+.cta-bar .cta-txt { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; line-height: 1.2; }
+.cta-bar .cta-t { font-size: 13.5px; font-weight: 800; letter-spacing: -.01em; }
+.cta-bar .cta-n { font-size: 11.5px; font-weight: 700; letter-spacing: .01em; opacity: .82; font-variant-numeric: tabular-nums; }
+.cta-bar svg { width: 18px; height: 18px; flex: none; }
 .cta-call { background: linear-gradient(135deg, #b28b4e, #8f6931) !important; color: #fff !important; fill: #fff; }
 .cta-sms { fill: var(--brass-deep); }
+
+/* 좁은 화면에서는 본문 CTA 2버튼을 한 줄에 하나씩 꽉 차게 */
+@media (max-width: 639px) {
+  .hero-actions .btn,
+  .benefit-actions .btn,
+  .cmp-cta .btn { flex: 1 1 100%; }
+}
 
 /* ---------- reveal ---------- */
 .reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s ease, transform .7s ease; }
@@ -1311,8 +1322,22 @@ section[id], main[id] { scroll-margin-top: calc(var(--head-h) + var(--ticker-h) 
   .faq summary { font-size: 15.5px; padding: 19px 34px 19px 0; }
   .faq details p { font-size: 13.5px; }
 
-  .site-foot { padding-bottom: 44px; }
-  .cta-bar { display: none; }
+  .site-foot { padding-bottom: 116px; }
+  .cta-bar {
+    left: 50%; right: auto; bottom: 18px;
+    width: min(660px, calc(100% - 48px));
+    transform: translateX(-50%);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(214, 183, 124, .55);
+    padding-bottom: 0;
+    box-shadow: 0 20px 42px -20px rgba(0, 0, 0, .55);
+  }
+  .cta-bar a { min-height: 56px; padding: 7px 14px; }
+  .cta-bar .cta-txt { flex-direction: row; align-items: baseline; gap: 8px; }
+  .cta-bar .cta-t { font-size: 14px; }
+  .cta-bar .cta-n { font-size: 13px; opacity: .88; }
+  .cta-bar svg { width: 17px; height: 17px; }
 
   .benefit { padding: 104px 0; }
 }
@@ -1322,7 +1347,7 @@ section[id], main[id] { scroll-margin-top: calc(var(--head-h) + var(--ticker-h) 
     grid-template-columns: minmax(0, 1.06fr) minmax(0, .94fr);
     align-items: center;
     gap: 48px;
-    padding: 52px 0 64px;
+    padding: 52px 32px 64px;
   }
   .hero-stage { order: 0; justify-self: end; width: 100%; }
   .hero-phone {

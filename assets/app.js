@@ -1,12 +1,21 @@
 /* CENTLUCE 용인 센트루체 — 랜딩 페이지 스크립트 (2026.12.22 개편)
-   백엔드가 없습니다. 예약 문의는 방문객의 문자 앱으로 내용을 넘겨 010-3371-5900에 보내는 방식입니다.
+   백엔드가 없습니다. 예약 문의는 방문객의 문자 앱으로 내용을 넘겨 010-4825-7879에 보내는 방식입니다.
    서버·이메일·웹훅으로 자동 전송되는 알림은 없습니다. */
 
 (function () {
   "use strict";
 
-  var TEL = "01033715900";        /* 문자 수신 번호 (표시: 010-3371-5900) */
-  var TEL_TEXT = "010-3371-5900";
+  var TEL = "01048257879";        /* 문자 수신 번호 (표시: 010-4825-7879) */
+  var TEL_TEXT = "010-4825-7879";
+  var isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent);
+  var SMS_SEP = isIOS ? "&" : "?";   /* iOS는 sms:번호&body=, Android는 sms:번호?body= */
+  var SMS_BODY = "[센트루체 방문 예약 문의] 방문 예약 문의드립니다.";
+
+  /* ---------- 문자 링크 (iOS/Android 호환) ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll("a[data-sms-link]"), function (a) {
+    var body = a.getAttribute("data-sms-body") || SMS_BODY;
+    a.setAttribute("href", "sms:" + TEL + SMS_SEP + "body=" + encodeURIComponent(body));
+  });
 
   /* ---------- 문자 예약 ---------- */
   var form = document.getElementById("smsForm");
@@ -62,7 +71,7 @@
       if (memo) lines.push("문의: " + memo);
 
       var text = lines.join("\n");
-      var href = "sms:" + TEL + "?&body=" + encodeURIComponent(text);
+      var href = "sms:" + TEL + SMS_SEP + "body=" + encodeURIComponent(text);
 
       if (retry) retry.setAttribute("href", href);
       if (fallbackText) fallbackText.textContent = text;
