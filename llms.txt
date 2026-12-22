@@ -6,7 +6,7 @@
 - 주소: 경기도 용인특례시 처인구 포곡읍 영문리 일원 (둔전역 생활권)
 - 상담 전화: 010-4825-7879 (우경컨설팅)
 - 분양·마케팅 문의: 우경컨설팅
-- 최근 갱신: 2026-12-22
+- 최근 갱신: 2026-12-23
 
 ## 현장 영상 · 보정 사진 (2026.12 촬영 · AI 보정 · 최신 홍보영상)
 
@@ -50,6 +50,7 @@
 ## 용인 칼럼
 
 - [용인 칼럼](https://wkhousing.com/magazine/): 용인특례시 처인구의 교통·산업·주거 환경 변화를 공개 자료와 보도로 확인해 정리하는 칼럼입니다.
+- [2027년 용인 32개교 130억·구성역 복합환승센터 — 12월 21일 마지막 간부회의가 공개한 생활권 숫자 다섯](https://wkhousing.com/magazine/yongin-2027-living-infra-1222/) (2026-12-23)
 - [2040년 용인 하수처리 용량 29% 확대 — 역삼·동림 신설, 송전 13배 증설, 132개 개발계획이 만든 인프라 숫자](https://wkhousing.com/magazine/yongin-sewerage-masterplan-2040/) (2026-12-22)
 - [용인~광주 고속화도로·오산~용인 고속도로 — 12월 18일 민투심 통과, 6,947억·1조 2,144억 용인 도로망 두 갈래](https://wkhousing.com/magazine/yongin-gwangju-osan-expressway-2026/) (2026-12-21)
 - [2030년까지 최대 1조 원 철도기금 — 경강선 연장·JTX·신봉동백선, 12월 용인 철도망 정리](https://wkhousing.com/magazine/yongin-railway-fund-2026/) (2026-12-20)
@@ -81,10 +82,10 @@
 ## 태그별 칼럼 (태그 허브)
 
 - [용인 칼럼 태그 전체](https://wkhousing.com/magazine/tags/): 주제별 칼럼 모음 허브
-- [용인특례시 태그 칼럼](https://wkhousing.com/magazine/tag/yongin-special-city/): 용인특례시의 행정·예산·도시계획과 생활권 변화를 공개 자료로 정리한 칼럼입니다. (11편)
-- [처인구 태그 칼럼](https://wkhousing.com/magazine/tag/cheoin-gu/): 용인특례시 처인구의 교통·산업·주거·시장 변화를 정리한 칼럼입니다. (8편)
+- [용인특례시 태그 칼럼](https://wkhousing.com/magazine/tag/yongin-special-city/): 용인특례시의 행정·예산·도시계획과 생활권 변화를 공개 자료로 정리한 칼럼입니다. (12편)
+- [처인구 태그 칼럼](https://wkhousing.com/magazine/tag/cheoin-gu/): 용인특례시 처인구의 교통·산업·주거·시장 변화를 정리한 칼럼입니다. (9편)
 - [용인반도체클러스터 태그 칼럼](https://wkhousing.com/magazine/tag/yongin-semiconductor-cluster/): 용인 반도체 클러스터와 산업단지 배후 도로·공급·고용 계획을 정리한 칼럼입니다. (2편)
-- [교통호재 태그 칼럼](https://wkhousing.com/magazine/tag/transport/): 고속도로·철도·도시계획도로 등 용인 처인구 교통망 확충 계획을 정리한 칼럼입니다. (5편)
+- [교통호재 태그 칼럼](https://wkhousing.com/magazine/tag/transport/): 고속도로·철도·도시계획도로 등 용인 처인구 교통망 확충 계획을 정리한 칼럼입니다. (6편)
 - [에버랜드 태그 칼럼](https://wkhousing.com/magazine/tag/everland/): 에버랜드와 용인 처인구 관광·생활권 변화를 연결해 정리한 칼럼입니다. (2편)
 - [둔전역 태그 칼럼](https://wkhousing.com/magazine/tag/dunjeon-station/): 용인 경전철 둔전역 생활권과 포곡읍 주변 교통·정주 여건을 정리한 칼럼입니다. (1편)
 - [타운하우스 태그 칼럼](https://wkhousing.com/magazine/tag/townhouse/): 용인 처인구 포곡읍의 타운하우스·단독주택 주거 여건을 정리한 칼럼입니다. (1편)
@@ -96,13 +97,13 @@
 - [양도세 태그 칼럼](https://wkhousing.com/magazine/tag/capital-gains-tax/): 양도소득세 보유·거주 공제와 세율 조정을 정리한 칼럼입니다. (1편)
 - [공시가격 태그 칼럼](https://wkhousing.com/magazine/tag/official-price/): 용인·경기 표준주택 공시가격안과 주간 시세를 정리한 칼럼입니다. (1편)
 - [도시계획 태그 칼럼](https://wkhousing.com/magazine/tag/urban-planning/): 용인특례시의 도시계획·하수도·처인구청 이전 등 중장기 계획을 정리한 칼럼입니다. (2편)
-- [개발호재 태그 칼럼](https://wkhousing.com/magazine/tag/development/): 용인 처인구의 개발계획과 기반시설 확충을 단계별로 정리한 칼럼입니다. (1편)
+- [개발호재 태그 칼럼](https://wkhousing.com/magazine/tag/development/): 용인 처인구의 개발계획과 기반시설 확충을 단계별로 정리한 칼럼입니다. (2편)
 - [철도 태그 칼럼](https://wkhousing.com/magazine/tag/railway/): 경강선 연장·JTX·신봉동백선 등 용인 철도망 계획과 재원을 정리한 칼럼입니다. (2편)
 - [경강선 태그 칼럼](https://wkhousing.com/magazine/tag/gyeonggang-line/): 경강선 연장 추진 현황과 국가철도망 계획상 위치를 정리한 칼럼입니다. (1편)
 - [JTX 태그 칼럼](https://wkhousing.com/magazine/tag/jtx/): 중부권광역급행철도(JTX)과 용인 민자노선 추진 현황을 정리한 칼럼입니다. (1편)
 - [포곡읍 태그 칼럼](https://wkhousing.com/magazine/tag/pogok-eup/): 용인 처인구 포곡읍의 생활도로·교통·정주 여건을 정리한 칼럼입니다. (1편)
 - [특례시 태그 칼럼](https://wkhousing.com/magazine/tag/special-city/): 2027년 6월 시행되는 특례시 특별법과 용인특례시 사무 특례를 정리한 칼럼입니다. (1편)
-- [자치행정 태그 칼럼](https://wkhousing.com/magazine/tag/local-admin/): 용인특례시 조직개편과 처인구 읍면동 행정 변화를 정리한 칼럼입니다. (1편)
+- [자치행정 태그 칼럼](https://wkhousing.com/magazine/tag/local-admin/): 용인특례시 조직개편과 처인구 읍면동 행정 변화를 정리한 칼럼입니다. (2편)
 - [예산 태그 칼럼](https://wkhousing.com/magazine/tag/budget/): 용인특례시 본예산과 교통·복지·도로 예산 배분을 정리한 칼럼입니다. (1편)
 - [원도심 태그 칼럼](https://wkhousing.com/magazine/tag/old-downtown/): 처인구청 이전과 김량장동 원도심 재생을 정리한 칼럼입니다. (1편)
 - [부동산시장 태그 칼럼](https://wkhousing.com/magazine/tag/yongin-market/): 용인 아파트 매매·전세 가격과 미분양 등 시장 지표를 정리한 칼럼입니다. (3편)
