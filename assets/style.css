@@ -92,6 +92,19 @@ section[id], main[id] { scroll-margin-top: calc(var(--head-h) + var(--ticker-h) 
   color: var(--ink-mute);
 }
 
+.photo-notice {
+  margin: 12px 0 0;
+  padding: 9px 12px;
+  display: inline-block;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--white);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
 /* ---------- header ---------- */
 .site-head {
   position: sticky;
