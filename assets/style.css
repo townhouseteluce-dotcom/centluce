@@ -574,6 +574,27 @@ section[id], main[id] { scroll-margin-top: calc(var(--head-h) + var(--ticker-h) 
 }
 
 /* =========================================================
+   PROMO — 2026.12 최신 홍보영상 (12.17 새컷)
+   ========================================================= */
+.promo { margin-top: 46px; padding-top: 34px; border-top: 1px solid rgba(246, 239, 225, .14); }
+.promo-k { margin: 0; font-size: 10.5px; font-weight: 700; letter-spacing: .3em; color: var(--brass-2); }
+.promo-title { margin: 10px 0 0; font-size: clamp(20px, 4.4vw, 28px); line-height: 1.35; color: var(--cream); }
+.promo-title em { font-style: normal; color: var(--brass-2); }
+.promo-grid { display: flex; gap: 12px; margin-top: 18px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 4px; }
+.promo-grid::-webkit-scrollbar { display: none; }
+.promo-card { flex: 0 0 64%; max-width: 300px; margin: 0; scroll-snap-align: start; }
+.promo-frame { position: relative; aspect-ratio: 9 / 16; border-radius: 18px; overflow: hidden; background: #000; border: 1px solid rgba(214, 183, 124, .26); }
+.promo-frame video { display: block; width: 100%; height: 100%; object-fit: cover; background: #000; }
+.promo-card figcaption { margin-top: 10px; font-size: 12px; line-height: 1.6; color: rgba(246, 239, 225, .68); }
+.promo-card figcaption strong { display: block; margin-bottom: 3px; color: var(--cream); font-size: 13.5px; }
+.promo-card figcaption em { margin-left: 6px; font-style: normal; color: var(--brass-2); font-size: 11.5px; font-variant-numeric: tabular-nums; }
+.promo-note { margin: 14px 0 0; font-size: 11.5px; line-height: 1.75; color: rgba(246, 239, 225, .46); }
+@media (min-width: 700px) {
+  .promo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; max-width: 700px; overflow: visible; }
+  .promo-card { flex: none; max-width: none; }
+}
+
+/* =========================================================
    PRICE
    ========================================================= */
 .price-trio {

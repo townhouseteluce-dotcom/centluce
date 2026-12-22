@@ -6,6 +6,7 @@
 - 구성: `index.html` · `assets/style.css` · `assets/app.js` · `assets/img/` · `assets/video/`
 - 상담·예약 번호: **010-4825-7879** · **010-3371-5900** (우경컨설팅)
 - **2026-12-22 전면 개편**: 실제 현장 촬영 영상 5종(`assets/video/hero-tour.mp4`, `tour-interior.mp4`, `tour-entry.mp4`, `tour-room.mp4`, `tour-terrace.mp4` — 2026-12-12 현장 방문 촬영 무편집 실사)과 실사 사진(외관 6컷·실내 5컷·노을 2컷, 가상 연출 없음) 중심으로 재구성했습니다. 기존 AI·슬라이드 홍보영상(`exterior.mp4`·`interior.mp4`)과 가상 연출 실내 사진, 유튜브 쇼츠 임베드는 모두 제거했습니다.
+- **2026-12-22 오후 최신 홍보영상 추가**: 구글 드라이브 최신 영상(2026-12-17) `센트루체_새컷A_가격형.mp4`·`센트루체_새컷B_도심형.mp4`를 웹용(`assets/video/cut-a-price.mp4` 2.8MB, `cut-b-city.mp4` 3.1MB — 720×1280 세로, H.264, 무음, faststart)으로 인코딩해 FILM 섹션 하단에 `PROMO` 블록으로 배치했습니다. 두 영상은 일부 장면에 '이미지 연출(가상)' 고지가 포함된 홍보영상이며, 포스터는 `assets/img/poster-cut-a.jpg`·`poster-cut-b.jpg`입니다.
 
 ## 안내 조건 (2026-12-12 가격 정정)
 
