@@ -417,3 +417,67 @@
   .mag-hero { padding-top: 56px; }
   .mag-card { padding: 26px 0 28px; }
 }
+
+/* ---------- 태그 (2026-12-22) ---------- */
+.mag-tagbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 24px;
+  padding: 0 0 18px;
+  border-bottom: 1px solid var(--line);
+}
+.mag-taglabel {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  color: var(--brass-deep, #8c662c);
+  margin-right: 4px;
+}
+.mag-tagbar a {
+  display: inline-flex;
+  align-items: center;
+  font-size: 12.5px;
+  line-height: 1.3;
+  padding: 7px 12px;
+  border: 1px solid var(--line);
+  background: var(--paper-2, #fff);
+  color: var(--ink-soft);
+  text-decoration: none;
+  transition: .18s;
+}
+.mag-tagbar a:hover { border-color: var(--brass); color: var(--brass-deep, #8c662c); }
+.mag-tagbar a.on { background: var(--deep, #12130f); border-color: var(--deep, #12130f); color: #f7f3ea; font-weight: 700; }
+.mag-tagbar a.mag-tagall { color: var(--brass-deep, #8c662c); border-color: var(--brass-2, #d6b77c); font-weight: 600; }
+.mag-taglist {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 24px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.mag-tagchip {
+  display: inline-flex;
+  align-items: center;
+  font-size: 12.5px;
+  line-height: 1.3;
+  padding: 6px 11px;
+  border: 1px solid var(--brass-2, #d6b77c);
+  background: var(--paper, #f7f3ea);
+  color: var(--brass-deep, #8c662c);
+  text-decoration: none;
+  transition: .18s;
+}
+.mag-tagchip:hover { background: var(--deep, #12130f); border-color: var(--deep, #12130f); color: #f7f3ea; }
+.mag-tagindex { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 4px 26px; }
+.mag-tagindex li { display: flex; flex-direction: column; gap: 5px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.mag-tagpill { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: var(--deep, #12130f); text-decoration: none; }
+.mag-tagpill:hover { color: var(--brass-deep, #8c662c); }
+.mag-tagpill span { font-size: 11px; font-weight: 600; color: var(--brass-deep, #8c662c); border: 1px solid var(--brass-2, #d6b77c); padding: 1px 6px; }
+.mag-tagsamples { font-size: 12px; line-height: 1.7; color: var(--ink-mute); }
+.mag-tagsamples a:hover { color: var(--brass-deep, #8c662c); text-decoration: underline; }
+.mag-taggrid { display: grid; grid-template-columns: 1fr; }
+.mag-crumb a { text-underline-offset: 2px; }
