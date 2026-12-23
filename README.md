@@ -71,7 +71,7 @@ git add -A && git commit -m "내용 수정" && git push
 | --- | --- |
 | canonical | 모든 공개 페이지 head에 자기 주소로 1개만 |
 | og / twitter | `og:url`·`og:image`(1200×630 JPEG)·`og:image:alt`·`twitter:card=summary_large_image` |
-| OG 대표 이미지 | `assets/img/og-home.jpg`(홈) · `og-magazine.jpg`(칼럼 목록·칼럼 01) · `og-unit.jpg`(칼럼 02) — 낮 외관 실사 크롭 |
+| OG 대표 이미지 | `assets/img/og-home.jpg`(홈, 2026-12-23 화보컷 크롭 — `?v=20261223b`) · `og-magazine.jpg`(칼럼 목록·칼럼 01) · `og-unit.jpg`(칼럼 02) |
 | 파비콘 | `favicon.svg`·`favicon.ico`·`favicon-32.png`·`favicon-192.png`·`favicon-512.png`·`apple-touch-icon.png` (2026-12-13 생성) |
 | JSON-LD | 홈: WebSite·RealEstateAgent·RealEstateListing(34평 572,000,000원)·BreadcrumbList / 칼럼 목록: CollectionPage / 칼럼: Article·BreadcrumbList |
 | 인증 | `naver-site-verification` 메타(홈), `google79b441060ba70d7b.html`(구글) |
@@ -87,4 +87,5 @@ git add -A && git commit -m "내용 수정" && git push
 - 이미지·문구에 확인되지 않은 단정 표현을 넣지 마세요.
 - 상세 지번은 페이지에 쓰지 않고 상담 시 안내합니다.
 
+- **2026-12-23 화보컷 8장 반영**: 사용자가 보낸 화보급 센트루체 사진 8장을 `assets/img/c-v4-01~08.jpg/.webp`로 최적화(1080폭, JPG q79 진행형·WebP q75)해 반영했습니다. 히어로는 간판·주차장 컷 `c-v4-hero.jpg/.webp`(810×1440 크롭)로 교체하고 `og:image`·`twitter:image`·JSON-LD 이미지를 새 간판·주차장 크롭 `og-home.jpg`(1200×630)로 바꾸면서 `?v=20261223b` 캐시 버스팅을 붙였습니다. PHOTO 01 외관·단지에는 간판·주차장(`c-v4-01`)과 잔디 마당(`c-v4-03`)을 맨 앞에 두고 중복인 `c-spring-01`을 제거(화보컷 2 + 보정 12 = 14컷), PHOTO 02 실내·다락은 `c-v4-04/05/06`(거실·침실 2)과 다락 라운지 `c-v4-08`(맨 뒤)로 5컷 재구성(`c-v3-01/02/03/05` 제거, `c-v3-04` 유지), PHOTO 03 테라스·외관은 `c-v4-07`(옥상 테라스)과 `c-v4-02`(화이트 외관·SUV)로 교체(`c-v2-07/09` 제거, `c-v2-08` 유지)했습니다. 새 화보컷은 모두 `이미지 연출(가상)` 태그를 유지하고, PHOTO 상단 고지에 `※ 실내 이미지는 가상연출 이미지가 포함되어 있습니다.`를 병기했습니다.
 - **2026-12-22 밤 2차(신규풀_1223) 연출컷 대개편**: 구글 드라이브 `신규풀_1223/센트루체`의 고화질 연출컷(1376×1840) 중 새 연출컷 5장(`1223_센트루체_07/06/08/09/10_연출.jpg` → `assets/img/c-v3-01~05.jpg/.webp`, 1080×1444)과 재업로드된 `cent_04.jpg`(히어로 컷 `assets/img/c-v3-hero.jpg/.webp`, 810×1440 크롭)을 반영했습니다. 히어로의 빈 세대 실사 영상(`hero-tour.mp4`·`poster-hero.jpg`)은 이미지 연출(가상) 컷으로 교체하고 파일을 제거했으며, PHOTO 02 실내·다락 6컷(`c-v2-01~06`)은 새 연출컷 5컷으로 교체(테라스·외관 `c-v2-07~09` 유지)했습니다. 1223 원본 중 실외 실사 5장(01~05)은 기존 보정 외관 사진과 중복·겨울 흙마당 컷이라 제외했습니다.

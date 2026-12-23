@@ -3,20 +3,20 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://wkhousing.com/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://wkhousing.com/assets/img/og-home.jpg</image:loc>
-      <image:title>용인 센트루체 — 처인구 포곡읍 영문리 34평 단독주택 외관 (AI 보정)</image:title>
+      <image:title>용인 센트루체 — 처인구 포곡읍 영문리 간판·주차장·마당 화보컷 (이미지 연출 가상)</image:title>
     </image:image>
     <image:image>
       <image:loc>https://wkhousing.com/assets/img/c-spring-03.jpg</image:loc>
       <image:title>센트루체 세대 외관과 봄 마당 — AI 보정 사진</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://wkhousing.com/assets/img/c-v2-07.jpg</image:loc>
-      <image:title>센트루체 옥상 테라스 — 소파와 시가지 뷰 (이미지 연출 · 가상)</image:title>
+      <image:loc>https://wkhousing.com/assets/img/c-v4-01.jpg</image:loc>
+      <image:title>센트루체 간판 · 주차장 — 화보컷 (이미지 연출 · 가상)</image:title>
     </image:image>
     <image:image>
       <image:loc>https://wkhousing.com/assets/img/c-night-01.jpg</image:loc>
