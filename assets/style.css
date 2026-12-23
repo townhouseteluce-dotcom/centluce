@@ -306,6 +306,8 @@ section[id], main[id] { scroll-margin-top: calc(var(--head-h) + var(--ticker-h) 
 .section--ink .eyebrow { color: var(--brass-2); }
 .section--ink .section-lead { color: rgba(246, 239, 225, .74); }
 .section--ink .section-lead strong { color: #fff; }
+.visit-benefit { margin-top: 8px; }
+.section--ink .visit-benefit strong { color: var(--brass-2); }
 .section--ink .fine { color: rgba(246, 239, 225, .46); }
 
 /* =========================================================
