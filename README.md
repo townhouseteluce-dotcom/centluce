@@ -4,6 +4,7 @@
 
 - 라이브: https://wkhousing.com/
 - 구성: `index.html` · `assets/style.css` · `assets/app.js` · `assets/img/` · `assets/video/`
+- **2026-12-24 2차 패치**: 메인에 `최신 매거진·지역 정보` 3편 카드(최신 글 3편 링크 + 핵심 태그 칩 10개 + `/magazine/` 전체 보기)와 `초간편 관심고객등록 · 방문예약` 폼(성함·연락처·방문 희망일 → `sms:01048257879` 문자 앱 연결, 전화 직통, 폴백 복사)을 추가하고, `/report/`의 남은 `텔루체` 표기를 제거했습니다. 공통 자산 캐시 쿼리는 `hub.css`·`hub.js?v=20261224b`.
 - **2026-12-24 v3 초압축 허브 개편**: 메인 `index.html`을 화이트+리치골드 허브(상단 고정 헤더+5탭 바, 히어로→요약 4칸→혜택 배너→메뉴 타일 5→현장 영상·화보 미리보기→입지 3줄→현장 안내, 첫 접속 방문 안내 팝업 `sessionStorage`)로 재구성하고, 상세 섹션을 `/price/`·`/location/`·`/gallery/`·`/faq/`·`/contact/` 5개 서브페이지로 분리 이동했습니다. 공통 스타일·스크립트는 `assets/hub.css`·`assets/hub.js`(light only 다크모드 반전 차단 포함). 빌더: `work/wkhousing-compact-qa/build.py`
 - 상담·예약 번호: **010-4825-7879** (우경컨설팅)
 - **2026-12-22 전면 개편**: 실제 현장 촬영 영상 4종(`tour-interior.mp4`, `tour-entry.mp4`, `tour-room.mp4`, `tour-terrace.mp4` — 2026-12-12 현장 방문 촬영 무편집 실사)과 실사 사진(외관 6컷·실내 5컷·노을 2컷, 가상 연출 없음) 중심으로 재구성했습니다. 기존 AI·슬라이드 홍보영상(`exterior.mp4`·`interior.mp4`)과 가상 연출 실내 사진, 유튜브 쇼츠 임베드는 모두 제거했습니다.

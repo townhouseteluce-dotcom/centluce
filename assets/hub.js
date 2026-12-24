@@ -175,4 +175,78 @@
       });
     }
   })();
+
+  /* ---------- 초간편 관심고객등록 · 방문예약 (문자 앱 연결) ---------- */
+  (function () {
+    var form = document.getElementById('hubSmsForm');
+    if (!form) return;
+    var TEL = '01048257879';
+    var isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent);
+    var SEP = isIOS ? '&' : '?';
+    var nameEl = document.getElementById('hubName');
+    var phoneEl = document.getElementById('hubPhone');
+    var dateEl = document.getElementById('hubDate');
+    var statusEl = document.getElementById('hubFormStatus');
+    var fallback = document.getElementById('hubSmsFallback');
+    var fallbackText = document.getElementById('hubSmsFallbackText');
+    var retry = document.getElementById('hubSmsRetry');
+    var copyBtn = document.getElementById('hubSmsCopy');
+
+    if (dateEl) {
+      var now = new Date();
+      var pad = function (n) { return String(n).padStart(2, '0'); };
+      dateEl.min = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate());
+    }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = (nameEl && nameEl.value || '').trim();
+      var phone = (phoneEl && phoneEl.value || '').trim();
+      var date = (dateEl && dateEl.value || '').trim();
+      if (!name) {
+        if (statusEl) statusEl.textContent = '성함을 입력해 주세요.';
+        if (nameEl) nameEl.focus();
+        return;
+      }
+      var digits = phone.replace(/[^0-9]/g, '');
+      if (digits.length < 9) {
+        if (statusEl) statusEl.textContent = '연락처를 다시 확인해 주세요.';
+        if (phoneEl) phoneEl.focus();
+        return;
+      }
+      var lines = ['[센트루체 관심고객등록·방문예약]', '성함: ' + name, '연락처: ' + phone];
+      if (date) lines.push('방문 희망일: ' + date);
+      var text = lines.join('\n');
+      var href = 'sms:' + TEL + SEP + 'body=' + encodeURIComponent(text);
+      if (retry) retry.setAttribute('href', href);
+      if (fallbackText) fallbackText.textContent = text;
+      if (statusEl) statusEl.textContent = '문자 앱으로 이동합니다. 전송 버튼을 눌러 주세요.';
+      window.location.href = href;
+      window.setTimeout(function () {
+        if (fallback && !document.hidden) fallback.hidden = false;
+      }, 1500);
+    });
+
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function () {
+        var text = fallbackText ? fallbackText.textContent : '';
+        if (!text) return;
+        var done = function () { copyBtn.textContent = '복사되었습니다'; };
+        function manualSelect() {
+          copyBtn.textContent = '내용을 길게 눌러 복사해 주세요';
+          var range = document.createRange();
+          var sel = window.getSelection();
+          if (!sel || !fallbackText) return;
+          range.selectNodeContents(fallbackText);
+          sel.removeAllRanges();
+          sel.addRange(range);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, manualSelect);
+        } else {
+          manualSelect();
+        }
+      });
+    }
+  })();
 })();

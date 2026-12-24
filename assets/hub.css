@@ -486,3 +486,55 @@ a.m-sum small{font-size:12px;color:var(--muted);line-height:1.4}
 @media(max-width:760px){.hrx-card{grid-template-columns:minmax(0,1fr)}.hrx-out{border-left:0;border-top:1px solid var(--hx-line)}}
 @media(max-width:700px){.hrx-wrap{padding:0 16px}.hrx-table{font-size:12.5px}.hrx-table th,.hrx-table td{padding:10px 8px}.hrx-table thead th{font-size:13px;padding-top:12px;padding-bottom:11px}.hrx-table thead th:first-child{width:58px;font-size:10px;letter-spacing:.04em}.hrx-table thead th.hrx-colA,.hrx-table thead th.hrx-colB{width:auto}.hrx-table thead th small{font-size:10.5px}.hrx-table tbody th{font-size:11px}.hrx-table tbody td{font-size:12.5px}.hrx-table tbody td .hrx-price{font-size:13px}.hrx-row>span{font-size:13px}.hrx-row>b{font-size:14.5px}.hrx-row.hrx-main>b{font-size:20px}}
 @media(max-width:400px){.hrx-table th,.hrx-table td{padding:9px 7px}.hrx-table thead th:first-child{width:52px}}
+
+/* =========================================================
+   2026-12-24 patch: 최신 매거진·지역 정보 3편 + 핵심 태그 칩
+   ========================================================= */
+.m-mag-lead{margin:-2px 0 10px;font-size:12.5px;line-height:1.6;color:var(--muted);letter-spacing:-.02em}
+.m-mag-list{display:grid;gap:8px}
+@media(min-width:760px){.m-mag-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}}
+a.m-mag-card{display:flex;flex-direction:column;gap:5px;padding:12px 13px;background:#fff;border:1px solid rgba(150,105,10,.26);border-radius:10px;box-shadow:0 2px 8px rgba(45,35,15,.06);-webkit-tap-highlight-color:transparent;transition:transform .18s,border-color .18s,box-shadow .18s}
+a.m-mag-card:hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 14px 24px -16px rgba(90,64,20,.5)}
+a.m-mag-card:active{transform:scale(.985)}
+.m-mag-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.m-mag-tag{display:inline-flex;align-items:center;padding:3px 8px;border-radius:999px;background:#FFF3D6;border:1px solid rgba(184,134,11,.36);font-size:10.5px;font-weight:800;letter-spacing:-.01em;color:#7E5A08;white-space:nowrap}
+.m-mag-date{font-size:11px;font-weight:600;letter-spacing:-.01em;color:var(--muted);white-space:nowrap}
+a.m-mag-card b{font-size:14.5px;font-weight:800;line-height:1.45;letter-spacing:-.035em;color:var(--ink)}
+a.m-mag-card small{font-size:12px;line-height:1.6;letter-spacing:-.02em;color:var(--muted)}
+.m-mag-go{margin-top:2px;font-size:12px;font-weight:800;color:#7E5A08}
+.m-mag-tags{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px}
+.m-mag-tags>span{font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--gold);margin-right:2px}
+.m-mag-tags a{display:inline-flex;align-items:center;padding:5px 10px;border-radius:999px;border:1px solid var(--line-gold);background:#FFFDF7;font-size:12px;font-weight:700;letter-spacing:-.02em;color:var(--gold-deep);white-space:nowrap;-webkit-tap-highlight-color:transparent;transition:border-color .16s,background .16s,color .16s}
+.m-mag-tags a:hover{background:#FFF3D6;border-color:var(--gold);color:#7E5A08}
+
+/* =========================================================
+   2026-12-24 patch: 초간편 관심고객등록 · 방문예약 폼
+   ========================================================= */
+.m-res-card{display:flex;flex-direction:column;gap:8px;padding:16px 14px;background:linear-gradient(160deg,#FFFDF7 0%,#FFF9EC 100%);border:1px solid #C4932E;border-radius:12px;box-shadow:0 10px 26px -18px rgba(140,96,0,.45)}
+@media(min-width:760px){.m-res-card{padding:22px 22px}}
+.m-res-k{align-self:flex-start;display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:#FFF1CB;border:1px solid rgba(184,134,11,.5);font-size:11.5px;font-weight:800;letter-spacing:-.01em;color:#7E5A08}
+.m-res-lead{font-size:13px;line-height:1.65;letter-spacing:-.02em;color:var(--ink-soft)}
+.m-res-lead strong{color:#7E5A08;font-weight:800}
+.m-res-form{display:flex;flex-direction:column;gap:9px;margin-top:2px}
+.m-res-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:420px){.m-res-row{grid-template-columns:1fr}}
+.m-res-field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.m-res-field label{font-size:12px;font-weight:700;letter-spacing:-.01em;color:var(--ink-soft)}
+.m-res-field label span{font-size:11px;font-weight:500;color:var(--muted)}
+.m-res-field input{display:block;width:100%;height:48px;margin:0;padding:0 12px;border:1px solid var(--line-gold);border-radius:8px;background:#fff;color:var(--ink);font-family:inherit;font-size:16px;font-weight:600;letter-spacing:-.01em;-webkit-appearance:none;appearance:none}
+.m-res-field input:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+.m-res-submit{width:100%;min-height:52px;padding:10px 12px;font-size:15px;font-weight:800;letter-spacing:-.02em;white-space:normal;text-align:center}
+.m-res-submit svg{width:16px;height:16px;flex:none}
+.m-res-note{font-size:12px;font-weight:700;line-height:1.55;color:#7E5A08}
+.m-res-note:empty{display:none}
+.m-res-fallback{margin-top:2px;padding:12px 13px;border:1px dashed var(--line-gold);border-radius:8px;background:#fff;font-size:12.5px;line-height:1.6;color:var(--ink-soft)}
+.m-res-fallback-title{margin-bottom:4px;font-size:12.5px;font-weight:800;color:#181512}
+.m-res-fallback-text{margin:0;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:#FFFBF3;font-size:12.5px;line-height:1.65;color:var(--ink-2);white-space:pre-wrap;word-break:break-all}
+.m-res-fallback-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.m-res-fallback-actions .btn{min-height:40px;padding:8px 12px;font-size:12.5px}
+.m-res-fallback-note{margin-top:6px;font-size:11.5px;color:var(--muted)}
+.m-res-call{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:420px){.m-res-call{grid-template-columns:1fr}}
+.m-res-call .btn{min-height:48px;padding:0 6px;font-size:13.5px;gap:6px;white-space:nowrap}
+.m-res-call .btn svg{width:15px;height:15px}
+.m-res-consent{font-size:11.5px;line-height:1.6;color:var(--muted)}
