@@ -3,6 +3,7 @@
 > 용인특례시 처인구 포곡읍 영문리(둔전역 생활권)의 20세대 프라이빗 단독주택 단지입니다. 34평 맞춤설계 5억 7,200만 원, 실입주금 2억대부터, 대출 최대 80%, 100% 사전예약제로 운영합니다.
 
 - 공식 사이트: https://wkhousing.com/
+- 페이지 구성(2026-12-24 v3 허브): [평형·분양가](https://wkhousing.com/price/) · [입지 환경](https://wkhousing.com/location/) · [갤러리](https://wkhousing.com/gallery/) · [계산기·FAQ](https://wkhousing.com/faq/) · [분양 문의](https://wkhousing.com/contact/)
 - 주소: 경기도 용인특례시 처인구 포곡읍 영문리 일원 (둔전역 생활권)
 - 상담 전화: 010-4825-7879 (우경컨설팅)
 - 분양·마케팅 문의: 우경컨설팅

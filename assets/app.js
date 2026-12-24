@@ -323,7 +323,8 @@
   var reopen = document.getElementById("benefitOpen");
   if (reopen) reopen.addEventListener("click", openDialog);
 
-  if (!isHiddenToday()) {
+  /* 2026-12-24 v3 허브: 자동 팝업은 body[data-benefit-auto="on"]인 페이지에서만 띄운다. */
+  if (document.body.getAttribute("data-benefit-auto") === "on" && !isHiddenToday()) {
     window.setTimeout(openDialog, 700);
   }
 })();
