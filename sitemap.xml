@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://wkhousing.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -25,12 +25,22 @@
   </url>
   <url>
     <loc>https://wkhousing.com/magazine/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://wkhousing.com/assets/img/og-magazine-day.jpg</image:loc>
       <image:title>용인 칼럼 — 용인특례시 처인구 교통·산업·주거 변화</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://wkhousing.com/magazine/yongin-gyeonggang-extension-1223/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://wkhousing.com/assets/img/og-magazine-day.jpg</image:loc>
+      <image:title>경강선 연장 37.97km, 용인·광주 공동 건의 — B/C 0.92·사업비 2조 3,154억·JTX 135km</image:title>
     </image:image>
   </url>
   <url>
@@ -165,25 +175,25 @@
   </url>
   <url>
     <loc>https://wkhousing.com/magazine/tags/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://wkhousing.com/magazine/tag/yongin-special-city/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://wkhousing.com/magazine/tag/cheoin-gu/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://wkhousing.com/magazine/tag/yongin-semiconductor-cluster/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -267,19 +277,19 @@
   </url>
   <url>
     <loc>https://wkhousing.com/magazine/tag/railway/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://wkhousing.com/magazine/tag/gyeonggang-line/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://wkhousing.com/magazine/tag/jtx/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
