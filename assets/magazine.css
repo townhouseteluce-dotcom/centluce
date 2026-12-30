@@ -481,3 +481,39 @@
 .mag-tagsamples a:hover { color: var(--brass-deep, #8c662c); text-decoration: underline; }
 .mag-taggrid { display: grid; grid-template-columns: 1fr; }
 .mag-crumb a { text-underline-offset: 2px; }
+
+/* 12-31 고정 사진 목록 썸네일 16:9 크롭 고정 */
+.mag-card-img { margin: 0 0 16px; overflow: hidden; border-radius: 16px; border: 1px solid var(--line); background: var(--paper-2); aspect-ratio: 16 / 9; }
+.mag-card-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* ---------- 12-30~31 신규 템플릿 보강 (mag-summary-title·plain table) ---------- */
+.mag-summary-title {
+  padding: 14px 18px 10px;
+  border-bottom: 1px solid var(--line-soft);
+  background: var(--paper-2);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--deep);
+}
+.mag-summary table { width: 100%; border-collapse: collapse; font-size: 12.5px; line-height: 1.6; }
+.mag-summary th, .mag-summary td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--line-soft); }
+.mag-summary thead th { font-size: 11.5px; font-weight: 700; color: var(--ink-mute); letter-spacing: .04em; background: #fffdf8; white-space: nowrap; }
+.mag-summary tbody tr:last-child td, .mag-summary tbody tr:last-child th { border-bottom: 0; }
+.mag-cta-title { font-family: "Noto Serif KR", serif; font-size: 19px; font-weight: 700; color: var(--deep); line-height: 1.45; }
+.mag-cta-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.mag-tagrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 24px; }
+.mag-article .mag-body p { margin-top: 14px; font-size: 15px; line-height: 1.95; color: var(--ink-soft); }
+.mag-article .mag-body h2 { margin-top: 38px; font-size: clamp(19px, 3vw, 24px); line-height: 1.45; color: var(--deep); font-family: "Noto Serif KR", serif; }
+.mag-article .mag-body .tablewrap { overflow-x: auto; margin-top: 18px; }
+.mag-article .mag-body .tablewrap table { width: 100%; min-width: 520px; border-collapse: collapse; font-size: 12.5px; line-height: 1.6; border: 1px solid var(--line); border-radius: 14px; }
+.mag-article .mag-body .tablewrap th, .mag-article .mag-body .tablewrap td { text-align: left; vertical-align: top; padding: 11px 13px; border-bottom: 1px solid var(--line-soft); }
+.mag-article .mag-body .tablewrap thead th { font-size: 11.5px; font-weight: 700; color: var(--ink-mute); background: #fffdf8; white-space: nowrap; }
+.mag-article .mag-body .tablewrap tbody tr:last-child td { border-bottom: 0; }
+.mag-article .mag-body .faq-list details { margin-top: 10px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+.mag-article .mag-body .faq-list summary { cursor: pointer; font-weight: 700; color: var(--deep); }
+.mag-article .mag-body .faq-list details p { margin-top: 8px; }
+.mag-article .mag-body .note { margin-top: 10px; font-size: 12px; line-height: 1.7; color: var(--ink-mute); }
+.mag-article .mag-body .tagchip { display: inline-block; padding: 4px 10px; margin: 0 4px 6px 0; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; color: var(--ink-soft); text-decoration: none; }
+.mag-article .mag-cta { margin-top: 34px; }
+.mag-article .mag-lead p { margin-top: 10px; }
+:root { --deep: #1c1a14; --brass-soft: #d8c49a; }
