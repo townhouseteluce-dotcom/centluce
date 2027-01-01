@@ -7,7 +7,7 @@
 - 주소: 경기도 용인특례시 처인구 포곡읍 영문리 일원 (둔전역 생활권)
 - 상담 전화: 010-4825-7879 (우경컨설팅)
 - 분양·마케팅 문의: 우경컨설팅
-- 최근 갱신: 2027-01-02
+- 최근 갱신: 2027-01-03
 
 ## 현장 영상 · 보정 사진 (2026.12 촬영 · AI 보정 · 최신 홍보영상)
 
@@ -51,7 +51,8 @@
 ## 용인 칼럼
 
 - [용인 칼럼](https://wkhousing.com/magazine/): 용인특례시 처인구의 교통·산업·주거 환경 변화를 공개 자료와 보도로 확인해 정리하는 칼럼입니다.
-- [최신 칼럼: 용인 반도체 클러스터 1단계 공업용수 공급 시작 — 하루 최대 26만 5,000톤·사업비 4,961억, 10월 HBM 수출 앞둔 처인구](https://wkhousing.com/magazine/yongin-semiconductor-cluster-industrial-water-0102/): 1.1 용인반도체클러스터 일반산단 1·2기 팹 공업용수 1단계 공급 시작 — 여주보 취수장·가압장 2곳·도수관로 36.8km·하루 최대 26만 5,000톤, 사업비 4,961억 원 전액 민간 부담·유수율 98%, 2027년 8만 3,244톤→2031년 20만 7,000톤, 2단계 팔당 30만 8,000톤. 34평 맞춤설계 5억 7,200만 원.
+- [최신 칼럼: 용인리버블자이르네 1월 분양 — 김량장동 277가구·옛 용인맨션 가로주택정비, 처인구 원도심 청약 체크](https://wkhousing.com/magazine/yongin-riverble-jairene-january-0103/): 자이에스앤디 2027년 1월 분양 — 처인구 김량장동 342-5(옛 용인맨션 부지) 가로주택정비사업, 지상 최고 32층·아파트 277가구(전용 59~84㎡)+오피스텔 6실(전용 91·117㎡)=283가구·실, 처인구 LTV 70%·토지거래허가구역 아님, 견본주택 유방동 517-1(고진역 인근) 1월 개관 예정. 34평 맞춤설계 5억 7,200만 원.
+- [이전 칼럼: 용인 반도체 클러스터 1단계 공업용수 공급 시작 — 하루 최대 26만 5,000톤·사업비 4,961억, 10월 HBM 수출 앞둔 처인구](https://wkhousing.com/magazine/yongin-semiconductor-cluster-industrial-water-0102/): 1.1 용인반도체클러스터 일반산단 1·2기 팹 공업용수 1단계 공급 시작 — 여주보 취수장·가압장 2곳·도수관로 36.8km·하루 최대 26만 5,000톤, 사업비 4,961억 원 전액 민간 부담·유수율 98%, 2027년 8만 3,244톤→2031년 20만 7,000톤, 2단계 팔당 30만 8,000톤. 34평 맞춤설계 5억 7,200만 원.
 - [이전 칼럼: 2027년 용인 신년사 — 2월 첫 클린룸·10월 HBM 수출, 처인구는 2026년 +2.91%·미분양 679호](https://wkhousing.com/magazine/yongin-2027-newyear-market-recap-0101/): 12.31 신년사가 예고한 2027년 용인 — 2월 첫 클린룸·10월 HBM 수출, 3월 반도체고교·5월 트리니티팹, 2040 도시기본계획·JTX 최대 5개역. 2026년 처인구 아파트 매매 +2.91%·전세 +4.51%, 기흥 +19.73%·수지 +19.06%, 용인시 11월 미분양 679호, 2027년 1월 1일 시행 부동산 제도와 34평 맞춤설계 5억 7,200만 원 비교.
 - [이전 칼럼: 용인 반도체 국가산단 기업이전단지 49만㎡ 확정 — 777만㎡ 안 15만 평·하루 3만 2,000㎥ 배수지](https://wkhousing.com/magazine/yongin-semiconductor-cluster-relocation-site-1231/): 12월 29일 국토부 고시 기업이전단지 49만㎡(15만 평)·하루 3만 2,000㎥ 배수지, 1공구 345만㎡ 착공, 사유지 99% 보상, 2028년 팹 1호기 착공 목표와 34평 맞춤설계 5억 7,200만 원 비교.
 - [이전 칼럼: 2027년 1월 달라지는 용인 생활 — 마을버스 +100원·보건증 무료·포곡읍 복지행정팀 신설](https://wkhousing.com/magazine/yongin-2027-changes-living-guide-1230/): 2027년 1월 1일 용인 마을버스 요금 100원 인상, 보건증 무료, 임신 지원금 50만 원, 포곡읍 복지행정팀 신설, 용인시 미분양 644호 통계와 34평 맞춤설계 5억 7,200만 원 비교.
@@ -93,8 +94,8 @@
 ## 태그별 칼럼 (태그 허브)
 
 - [용인 칼럼 태그 전체](https://wkhousing.com/magazine/tags/): 주제별 칼럼 모음 허브
-- [용인특례시 태그 칼럼](https://wkhousing.com/magazine/tag/yongin-special-city/): 용인특례시의 행정·예산·도시계획과 생활권 변화를 공개 자료로 정리한 칼럼입니다. (20편)
-- [처인구 태그 칼럼](https://wkhousing.com/magazine/tag/cheoin-gu/): 용인특례시 처인구의 교통·산업·주거·시장 변화를 정리한 칼럼입니다. (18편)
+- [용인특례시 태그 칼럼](https://wkhousing.com/magazine/tag/yongin-special-city/): 용인특례시의 행정·예산·도시계획과 생활권 변화를 공개 자료로 정리한 칼럼입니다. (21편)
+- [처인구 태그 칼럼](https://wkhousing.com/magazine/tag/cheoin-gu/): 용인특례시 처인구의 교통·산업·주거·시장 변화를 정리한 칼럼입니다. (19편)
 - [용인반도체클러스터 태그 칼럼](https://wkhousing.com/magazine/tag/yongin-semiconductor-cluster/): 용인 반도체 클러스터와 산업단지 배후 도로·공급·고용 계획을 정리한 칼럼입니다. (6편)
 - [교통호재 태그 칼럼](https://wkhousing.com/magazine/tag/transport/): 고속도로·철도·도시계획도로 등 용인 처인구 교통망 확충 계획을 정리한 칼럼입니다. (6편)
 - [에버랜드 태그 칼럼](https://wkhousing.com/magazine/tag/everland/): 에버랜드와 용인 처인구 관광·생활권 변화를 연결해 정리한 칼럼입니다. (2편)
@@ -116,8 +117,8 @@
 - [특례시 태그 칼럼](https://wkhousing.com/magazine/tag/special-city/): 2027년 6월 시행되는 특례시 특별법과 용인특례시 사무 특례를 정리한 칼럼입니다. (1편)
 - [자치행정 태그 칼럼](https://wkhousing.com/magazine/tag/local-admin/): 용인특례시 조직개편과 처인구 읍면동 행정 변화를 정리한 칼럼입니다. (3편)
 - [예산 태그 칼럼](https://wkhousing.com/magazine/tag/budget/): 용인특례시 본예산과 교통·복지·도로 예산 배분을 정리한 칼럼입니다. (1편)
-- [원도심 태그 칼럼](https://wkhousing.com/magazine/tag/old-downtown/): 처인구청 이전과 김량장동 원도심 재생을 정리한 칼럼입니다. (1편)
-- [부동산시장 태그 칼럼](https://wkhousing.com/magazine/tag/yongin-market/): 용인 아파트 매매·전세 가격과 미분양 등 시장 지표를 정리한 칼럼입니다. (4편)
+- [원도심 태그 칼럼](https://wkhousing.com/magazine/tag/old-downtown/): 처인구청 이전과 김량장동 원도심 재생을 정리한 칼럼입니다. (2편)
+- [부동산시장 태그 칼럼](https://wkhousing.com/magazine/tag/yongin-market/): 용인 아파트 매매·전세 가격과 미분양 등 시장 지표를 정리한 칼럼입니다. (5편)
 - [고속도로 태그 칼럼](https://wkhousing.com/magazine/tag/expressway/): 용인~광주 고속화도로·오산~용인 고속도로 등 도로 사업을 정리한 칼럼입니다. (1편)
 - [도로망 태그 칼럼](https://wkhousing.com/magazine/tag/road-network/): 용인 처인구 도로망 확충과 남은 절차를 정리한 칼럼입니다. (1편)
 - [하수처리 태그 칼럼](https://wkhousing.com/magazine/tag/sewerage/): 2040 용인 하수도정비기본계획과 하수처리구역 확대를 정리한 칼럼입니다. (1편)
@@ -125,7 +126,7 @@
 - [수도권 태그 칼럼](https://wkhousing.com/magazine/tag/capital-area/): 수도권 규제지역과 용인 주택담보대출 조건을 정리한 칼럼입니다. (1편)
 - [생활인프라 태그 칼럼](https://wkhousing.com/magazine/tag/living-infra/): 용인특례시의 보건소·생활 지원 등 일상 인프라와 생활 여건을 정리한 칼럼입니다. (1편)
 - [복지 태그 칼럼](https://wkhousing.com/magazine/tag/welfare/): 용인특례시의 어르신 교통비·산후조리비·건강진단결과서 무료 등 생활 복지 지원을 정리한 칼럼입니다. (1편)
-- [용인센트루체 태그 칼럼](https://wkhousing.com/magazine/tag/centluce/): 용인특례시 처인구 포곡읍 영문리·둔전역 역세권 용인 센트루체(34평 맞춤설계)의 분양 조건과 주변 시세를 숫자로 정리한 칼럼입니다. (7편)
+- [용인센트루체 태그 칼럼](https://wkhousing.com/magazine/tag/centluce/): 용인특례시 처인구 포곡읍 영문리·둔전역 역세권 용인 센트루체(34평 맞춤설계)의 분양 조건과 주변 시세를 숫자로 정리한 칼럼입니다. (8편)
 - [처인구타운하우스 태그 칼럼](https://wkhousing.com/magazine/tag/cheoin-townhouse/): 용인특례시 처인구의 단독형 타운하우스와 아파트 84㎡를 가격·마당·주차·층간소음 기준으로 비교한 칼럼입니다. (2편)
 - [34평맞춤설계 태그 칼럼](https://wkhousing.com/magazine/tag/custom-34/): 용인특례시 처인구 용인 센트루체 34평 맞춤설계 5억 7,200만 원의 조건과 실입주금·대출·취득세를 숫자로 정리한 칼럼입니다. (2편)
 - [용인타운하우스 태그 칼럼](https://wkhousing.com/magazine/tag/yongin-townhouse/): 용인특례시 처인구 포곡읍 영문리·둔전역 역세권 용인 타운하우스의 가격과 주거 조건을 공개 자료로 정리한 칼럼입니다. (4편)
@@ -134,6 +135,6 @@
 - [둔전역타운하우스 태그 칼럼](https://wkhousing.com/magazine/tag/dunjeon-townhouse/): 용인특례시 처인구 포곡읍 둔전역 생활권의 타운하우스와 단독주택 시장 숫자를 정리한 칼럼입니다. (5편)
 - [주택시장통계 태그 칼럼](https://wkhousing.com/magazine/tag/market-stats/): 한국부동산원 주간 아파트 가격 동향과 청약·미분양 통계를 숫자로 정리한 칼럼입니다. (1편)
 - [용인부동산 태그 칼럼](https://wkhousing.com/magazine/tag/yongin-budongsan/): 용인특례시 부동산 시장의 가격·청약·공급·개발 숫자를 공개 자료로 정리한 칼럼입니다. (1편)
-- [청약 태그 칼럼](https://wkhousing.com/magazine/tag/subscription/): 경기 남부 청약 경쟁률과 1순위 미달·잔여 물량 등 청약 시장 흐름을 정리한 칼럼입니다. (1편)
+- [청약 태그 칼럼](https://wkhousing.com/magazine/tag/subscription/): 경기 남부 청약 경쟁률과 1순위 미달·잔여 물량 등 청약 시장 흐름을 정리한 칼럼입니다. (2편)
 
 - 매거진 모든 칼럼 하단에는 핵심 태그 4~6개가 연결되어 있고, 태그를 누르면 같은 주제의 정적 태그 페이지로 이동합니다.
