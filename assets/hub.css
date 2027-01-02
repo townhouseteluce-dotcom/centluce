@@ -577,3 +577,46 @@ a.m-mag-card small{font-size:12px;line-height:1.6;letter-spacing:-.02em;color:va
 .bm-preview{margin:6px 0 0;padding:8px 10px;border:1px dashed rgba(150,105,10,.4);border-radius:6px;background:#FFFDF8;font:inherit;font-size:11.5px;line-height:1.55;color:#4A4236;white-space:pre-wrap;word-break:break-all;max-height:104px;overflow-y:auto;-webkit-user-select:all;user-select:all}
 .bm-note{margin-top:7px;font-size:11.5px;color:var(--muted);line-height:1.55}
 .bm-more{display:flex;align-items:center;justify-content:center;min-height:38px;margin-top:8px;border-top:1px dashed rgba(150,105,10,.3);padding-top:8px;font-size:12.5px;font-weight:800;color:#7E5A08}
+
+/* =========================================================
+   2027.01 한정 — 프리미엄 가전 10종 무상 제공 이벤트 (홈)
+   ========================================================= */
+.gj{position:relative;padding:18px 13px 15px;border:1px solid #E6B9AA;border-radius:14px;background:linear-gradient(180deg,#FFF2E6 0%,#FFFBF5 46%,#FFEFE0 100%);box-shadow:0 20px 38px -28px rgba(150,30,30,.55);overflow:hidden}
+.gj::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#A32129,#D2453F 55%,#C4932E)}
+.gj-head{margin:0 0 12px}
+.gj-badge{display:inline-flex;align-items:center;padding:5px 12px;border-radius:999px;background:linear-gradient(180deg,#C6323A,#A31E27);color:#FFF4DE;font-size:12px;font-weight:800;letter-spacing:.01em;line-height:1.35;box-shadow:0 6px 14px -9px rgba(140,20,26,.9)}
+.gj-head h2{margin:0;font-size:clamp(21px,5.8vw,30px);font-weight:800;line-height:1.24;letter-spacing:-.045em;color:#231A14}
+.gj-head h2 .gj-kicker{display:block;margin:10px 0 2px;font-size:13.5px;font-weight:800;line-height:1.4;letter-spacing:-.02em;color:#A32129}
+.gj-head h2 em{font-style:normal;color:#B0272E}
+.gj-lead{margin-top:7px;font-size:13px;line-height:1.6;color:#6B4A3A}
+.gj-body{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.gj-poster{width:100%;max-width:420px;margin:0 auto}
+.gj-poster a{position:relative;display:block;border-radius:12px;overflow:hidden;border:1px solid #E3BFB0;background:#FFF7EF;box-shadow:0 16px 30px -20px rgba(120,30,20,.55);cursor:zoom-in;-webkit-tap-highlight-color:transparent}
+.gj-poster img{width:100%;height:auto;display:block;transition:transform .35s ease}
+.gj-poster a:hover img{transform:scale(1.02)}
+.gj-poster a:focus-visible{outline:3px solid #B0272E;outline-offset:3px}
+.gj-zoom{position:absolute;right:9px;bottom:9px;display:inline-flex;align-items:center;gap:4px;padding:6px 11px;border-radius:999px;background:rgba(35,20,14,.8);color:#FFF3DC;font-size:11.5px;font-weight:700;line-height:1.3;letter-spacing:.01em}
+.gj-list{display:flex;flex-direction:column;gap:11px;min-width:0;counter-reset:gj}
+.gj-group h3{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 7px;font-size:14px;font-weight:800;letter-spacing:-.035em;line-height:1.35;color:#8E1B22}
+.gj-group h3::before{content:"";width:4px;height:15px;border-radius:2px;flex:none;background:linear-gradient(180deg,#C6323A,#A32129)}
+.gj-group h3 small{font-size:11.5px;font-weight:700;letter-spacing:-.01em;color:#A5776A}
+.gj-items{display:grid;grid-template-columns:minmax(0,1fr);gap:6px}
+.gj-items li{position:relative;display:flex;flex-direction:column;gap:1px;padding:8px 10px 8px 33px;border:1px solid #EFD8C6;border-radius:8px;background:#FFFFFF;box-shadow:0 2px 8px rgba(120,50,30,.05)}
+.gj-items li::before{counter-increment:gj;content:counter(gj);position:absolute;left:8px;top:50%;width:19px;height:19px;margin-top:-9.5px;border-radius:50%;background:linear-gradient(180deg,#C6323A,#9E1C25);color:#FFF4DE;font-size:10.5px;font-weight:800;line-height:19px;text-align:center}
+.gj-items li b{font-size:13.5px;font-weight:700;letter-spacing:-.035em;line-height:1.38;color:#231A14}
+.gj-items li span{font-size:11.5px;line-height:1.4;color:#8A7666}
+.gj-note{font-size:11.5px;line-height:1.62;color:#7C6155}
+.gj-cta{display:flex}
+.gj-call{flex:1 1 220px;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:50px;padding:0 14px;font-size:15px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.gj-call svg{width:17px;height:17px;flex:none}
+@media(min-width:520px){.gj-items{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}}
+@media(min-width:860px){
+  .gj{padding:24px 24px 22px}
+  .gj-head{margin-bottom:16px}
+  .gj-body{grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:24px;align-items:start}
+  .gj-poster{max-width:none;margin:0}
+  .gj-list{gap:12px}
+  .gj-head h2 .gj-kicker{font-size:14.5px}
+  .gj-lead{font-size:13.5px}
+}
+@media(min-width:1040px){.gj-body{grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:28px}}
